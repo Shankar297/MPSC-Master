@@ -1,0 +1,3557 @@
+[
+  {
+    "id": "mcq_mhi_1",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Battle of Plassey was fought in which year?",
+    "options": [
+      "1757",
+      "1764",
+      "1799",
+      "1818"
+    ],
+    "answer": 0,
+    "explanation": "The Battle of Plassey was fought on June 23, 1757 between the British East India Company led by Robert Clive and Siraj-ud-Daulah, the Nawab of Bengal. Mir Jafar betrayed Siraj, leading to a decisive British victory.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_2",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "Which treaty gave the British East India Company the Diwani rights over Bengal, Bihar and Orissa?",
+    "options": [
+      "Treaty of Plassey",
+      "Treaty of Allahabad",
+      "Treaty of Salbai",
+      "Treaty of Bassein"
+    ],
+    "answer": 1,
+    "explanation": "The Treaty of Allahabad (1765) was signed between Robert Clive and Mughal Emperor Shah Alam II after the Battle of Buxar (1764). Shah Alam granted the Diwani (revenue collection) rights of Bengal, Bihar, and Orissa to the EIC in exchange for an annual payment of Rs. 26 lakhs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_3",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Subsidiary Alliance System was introduced by which Governor-General?",
+    "options": [
+      "Lord Cornwallis",
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Lord Hastings"
+    ],
+    "answer": 1,
+    "explanation": "The Subsidiary Alliance System was introduced by Lord Wellesley, who served as Governor-General from 1798 to 1805. The first state to accept it was Hyderabad (1798), followed by Mysore (1799) and many others.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_4",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "Under the Doctrine of Lapse, which state was the FIRST to be annexed by the British?",
+    "options": [
+      "Jhansi",
+      "Nagpur",
+      "Satara",
+      "Sambalpur"
+    ],
+    "answer": 2,
+    "explanation": "Satara (a Bhonsle Maratha state in Maharashtra) was the first state to be annexed under the Doctrine of Lapse in 1848, the same year Dalhousie became Governor-General. Its raja died without a natural male heir.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_5",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The first passenger railway in India ran between which two cities?",
+    "options": [
+      "Calcutta to Raniganj",
+      "Bombay to Thane",
+      "Madras to Arcot",
+      "Delhi to Ambala"
+    ],
+    "answer": 1,
+    "explanation": "India's first passenger railway ran between Bombay (Bori Bunder, now CST) and Thane on April 16, 1853. The train covered 34 km and was hauled by three locomotives. It was introduced during the tenure of Lord Dalhousie.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_6",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Convention of Wadgaon (1779), which was humiliating for the British, belongs to which Anglo-Maratha War?",
+    "options": [
+      "First Anglo-Maratha War",
+      "Second Anglo-Maratha War",
+      "Third Anglo-Maratha War",
+      "Fourth Anglo-Maratha War"
+    ],
+    "answer": 0,
+    "explanation": "The Convention of Wadgaon (January 1779) was signed during the First Anglo-Maratha War (1775-1782). The British forces under Colonel Cockburn were surrounded near Pune and forced to surrender all territories gained since 1773 — a humiliating British defeat.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_7",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Treaty of Bassein (1802) was signed between the British and which Maratha chief?",
+    "options": [
+      "Scindia of Gwalior",
+      "Bhonsle of Nagpur",
+      "Holkar of Indore",
+      "Peshwa Baji Rao II"
+    ],
+    "answer": 3,
+    "explanation": "The Treaty of Bassein was signed on December 31, 1802 between the British East India Company and Peshwa Baji Rao II. By accepting the Subsidiary Alliance, Baji Rao II became a British protectorate — this is called the 'death warrant' of the Maratha Empire.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_8",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "Awadh was annexed by the British in 1856 on which grounds?",
+    "options": [
+      "Doctrine of Lapse",
+      "Misgovernance",
+      "Treaty violation",
+      "Subsidiary Alliance default"
+    ],
+    "answer": 1,
+    "explanation": "Awadh (Oudh) was annexed by Lord Dalhousie in 1856 on grounds of misgovernance and maladministration — NOT under the Doctrine of Lapse (which required absence of natural male heir). Nawab Wajid Ali Shah was exiled to Calcutta. This was highly controversial as Awadh had been a loyal ally.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_9",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Battle of Buxar (1764) was fought against a combined force. Which of the following was NOT a part of this combined force?",
+    "options": [
+      "Mir Qasim (Nawab of Bengal)",
+      "Shuja-ud-Daulah (Nawab of Awadh)",
+      "Shah Alam II (Mughal Emperor)",
+      "Siraj-ud-Daulah (Nawab of Bengal)"
+    ],
+    "answer": 3,
+    "explanation": "Siraj-ud-Daulah was defeated and killed at the Battle of Plassey in 1757 — before the Battle of Buxar (1764). The combined force at Buxar consisted of Mir Qasim (Nawab of Bengal), Shuja-ud-Daulah (Nawab of Awadh), and Shah Alam II (Mughal Emperor).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_10",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Mahatma Jyotirao Phule founded the Satyashodhak Samaj in which year?",
+    "options": [
+      "1863",
+      "1873",
+      "1883",
+      "1893"
+    ],
+    "answer": 1,
+    "explanation": "Jyotirao Phule founded the Satyashodhak Samaj ('Truth Seekers' Society') on September 24, 1873 in Pune. Its primary objective was to liberate the Shudras and Ati-Shudras (untouchables) from Brahminical domination and superstitious practices.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_11",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Phule's book 'Gulamgiri' (Slavery) was published in which year and to whom was it dedicated?",
+    "options": [
+      "1873, dedicated to the peasants of Maharashtra",
+      "1873, dedicated to American abolitionists",
+      "1883, dedicated to Savitribai Phule",
+      "1855, dedicated to the Satyashodhak Samaj"
+    ],
+    "answer": 1,
+    "explanation": "Gulamgiri was published in 1873, the same year the Satyashodhak Samaj was founded. It was dedicated to the people of America who had fought to free Black slaves from racial slavery. Phule drew a direct and powerful parallel between racial slavery in America and caste-based slavery in India.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_12",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Who opened the first school for girls in Pune in 1848?",
+    "options": [
+      "Pandita Ramabai",
+      "Savitribai Phule and Jyotirao Phule",
+      "Tarabai Shinde",
+      "Anandibai Joshi"
+    ],
+    "answer": 1,
+    "explanation": "Jyotirao Phule and Savitribai Phule opened the first girls' school in Pune at Bhide Wada in 1848. Savitribai Phule became India's first female teacher. The school faced fierce opposition from orthodox sections of society who threw dung and stones at Savitribai.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_13",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "The Mahad Satyagraha of 1927 was led by Dr. B.R. Ambedkar to assert which right?",
+    "options": [
+      "Right to enter temples",
+      "Right to use a public water tank",
+      "Right to purchase land",
+      "Right to receive education"
+    ],
+    "answer": 1,
+    "explanation": "The Mahad Satyagraha (March 20, 1927) was organised by Ambedkar at Mahad, Raigad district, to assert Dalits' right to use the Chavadar Tank — a public water tank. Ambedkar also burned the Manusmriti at this same event on December 25, 1927.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_14",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "The Poona Pact of 1932 was signed between Dr. Ambedkar and Mahatma Gandhi on which issue?",
+    "options": [
+      "Abolition of untouchability",
+      "Separate electorates for Dalits vs. reserved seats",
+      "Temple entry for untouchables",
+      "Dalit representation in the Cabinet"
+    ],
+    "answer": 1,
+    "explanation": "The Communal Award (1932) by British PM Ramsay MacDonald gave Dalits separate electorates. Gandhi went on a fast-unto-death opposing this. The Poona Pact (September 26, 1932) was signed — separate electorates were abandoned in exchange for reserved seats for Dalits being increased from 71 to 148 in provincial legislatures.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_15",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Where did Dr. Ambedkar convert to Buddhism along with approximately 6 lakh followers?",
+    "options": [
+      "Pune",
+      "Mumbai",
+      "Nagpur",
+      "Nashik"
+    ],
+    "answer": 2,
+    "explanation": "On October 14, 1956 (Vijayadashami), Ambedkar and approximately 6 lakh followers converted to Buddhism at Nagpur. This was the largest mass religious conversion in modern history. Ambedkar passed away just 65 days later on December 6, 1956.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_16",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Gopal Ganesh Agarkar's newspaper 'Sudharak' was founded in which year?",
+    "options": [
+      "1881",
+      "1885",
+      "1888",
+      "1893"
+    ],
+    "answer": 2,
+    "explanation": "Agarkar founded 'Sudharak' (Reformer) in 1888 after parting ways with Tilak over their fundamental disagreement — Tilak wanted political freedom first; Agarkar wanted social reform first. Sudharak became a platform for his rationalist, anti-caste, pro-women views.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_17",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Which book by Tarabai Shinde (1882) is considered one of India's earliest feminist documents?",
+    "options": [
+      "Gulamgiri",
+      "Stri Purush Tulana",
+      "Tritiya Ratna",
+      "Shetkaryacha Asud"
+    ],
+    "answer": 1,
+    "explanation": "Tarabai Shinde wrote 'Stri Purush Tulana' (Comparison of Men and Women) in 1882. It is considered one of India's earliest feminist texts. Shinde brilliantly exposed the double standards of a society that condemned widows while pardoning men for the same behaviour.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_18",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Pandita Ramabai founded Sharada Sadan in 1889, primarily for which community?",
+    "options": [
+      "Dalit women",
+      "Muslim widows",
+      "Upper-caste Hindu widows",
+      "Tribal women"
+    ],
+    "answer": 2,
+    "explanation": "Pandita Ramabai founded Sharada Sadan in Pune in 1889 primarily as a home and school for upper-caste Hindu widows who had been ostracised by society after their husbands' deaths. Later she founded Mukti Mission (1898) at Kedgaon for broader rescue work.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_19",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "Who was the first martyr of the Revolt of 1857?",
+    "options": [
+      "Bahadur Shah Zafar",
+      "Nana Sahib",
+      "Mangal Pandey",
+      "Tantia Tope"
+    ],
+    "answer": 2,
+    "explanation": "Mangal Pandey of the 34th Bengal Native Infantry attacked British officers at Barrackpore on March 29, 1857, protesting the greased cartridge issue. He was arrested, tried by court martial, and hanged on April 8, 1857 — making him the first martyr of the revolt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_20",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "The Revolt of 1857 formally started at which place on 10 May 1857?",
+    "options": [
+      "Delhi",
+      "Kanpur",
+      "Meerut",
+      "Barrackpore"
+    ],
+    "answer": 2,
+    "explanation": "The sepoys at Meerut revolted on the night of May 10, 1857 — freed their imprisoned comrades who had refused to use greased cartridges, killed British officers, and marched to Delhi the next morning. While Mangal Pandey's action at Barrackpore was earlier, Meerut is considered the formal starting point.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_21",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "Who was the military leader of the revolt at Delhi in 1857?",
+    "options": [
+      "Bahadur Shah Zafar",
+      "Bakht Khan",
+      "Nana Sahib",
+      "Khan Bahadur Khan"
+    ],
+    "answer": 1,
+    "explanation": "Bahadur Shah Zafar II was the nominal leader (political figurehead) of the revolt at Delhi, but the actual military leadership was provided by Bakht Khan, a subedar of the Bengal Artillery who commanded the rebel forces. Bahadur Shah was an old poet-king with little real military ability.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_22",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "Rani Lakshmibai of Jhansi was denied her adopted son's succession rights under which policy?",
+    "options": [
+      "Subsidiary Alliance",
+      "Doctrine of Lapse",
+      "Regulating Act",
+      "Pitts India Act"
+    ],
+    "answer": 1,
+    "explanation": "After Maharaja Gangadhar Rao of Jhansi died in 1853 without a natural male heir, the Doctrine of Lapse was applied and Jhansi was annexed in 1854. Rani Lakshmibai's adopted son Damodar Rao was not recognised — a key grievance that led her to join the 1857 Revolt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_23",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "Rani Lakshmibai died in battle on which date?",
+    "options": [
+      "June 18, 1858",
+      "April 8, 1857",
+      "November 1, 1858",
+      "September 20, 1857"
+    ],
+    "answer": 0,
+    "explanation": "Rani Lakshmibai died fighting in battle at Kotah-ki-Serai near Gwalior on June 18, 1858. She was fighting against General Hugh Rose's forces. General Hugh Rose himself praised her as 'the best and bravest military leader of the rebels'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_24",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "The Government of India Act 1858 transferred power from which authority to the British Crown?",
+    "options": [
+      "The Board of Control",
+      "The East India Company",
+      "The Supreme Council",
+      "The India Council"
+    ],
+    "answer": 1,
+    "explanation": "The Government of India Act 1858 dissolved the British East India Company and transferred its powers to the British Crown. The Governor-General was now also titled Viceroy. The first Viceroy was Lord Canning. A Secretary of State for India was appointed in London.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_25",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "Where was Bahadur Shah Zafar II exiled after the suppression of the 1857 Revolt?",
+    "options": [
+      "Andaman Islands",
+      "Rangoon, Burma",
+      "Cape Town, South Africa",
+      "Ceylon (Sri Lanka)"
+    ],
+    "answer": 1,
+    "explanation": "After the fall of Delhi in September 1857, Bahadur Shah Zafar II was captured at Humayun's Tomb by Lieutenant Hudson. He was tried for treason and exiled to Rangoon (Yangon), Burma where he died on November 7, 1862 — the last Mughal Emperor, buried in Rangoon.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_26",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "V.D. Savarkar described the revolt of 1857 as which of the following in his famous book?",
+    "options": [
+      "The Sepoy Mutiny",
+      "The First War of Indian Independence",
+      "The Great Indian Rebellion",
+      "The People's Revolt"
+    ],
+    "answer": 1,
+    "explanation": "Vinayak Damodar Savarkar wrote 'The Indian War of Independence 1857' (published 1909 in London) calling it the 'First War of Indian Independence'. The British called it a 'Sepoy Mutiny'. The book was banned in India by the British government.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_27",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "Who founded the Indian National Congress in 1885?",
+    "options": [
+      "Dadabhai Naoroji",
+      "W.C. Banerjee",
+      "A.O. Hume",
+      "Bal Gangadhar Tilak"
+    ],
+    "answer": 2,
+    "explanation": "The Indian National Congress was founded by A.O. Hume (Allan Octavian Hume), a retired British ICS officer, on December 28, 1885 in Bombay. The first president was Womesh Chunder (W.C.) Banerjee. The first session was held at Gokuldas Tejpal Sanskrit College, Bombay.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_28",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Surat Split of 1907 divided the Indian National Congress between which two factions?",
+    "options": [
+      "Revolutionaries and Moderates",
+      "Moderates and Extremists",
+      "Hindus and Muslims",
+      "Congress and Muslim League"
+    ],
+    "answer": 1,
+    "explanation": "The 1907 Surat Session saw a bitter split between the Moderates (led by Gokhale, Pherozeshah Mehta) and the Extremists (led by Tilak). The immediate cause was dispute over the Congress presidency and the adoption of the Extremist programme (Swaraj, Swadeshi, Boycott).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_29",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Non-Cooperation Movement was withdrawn by Gandhi in 1922 following which event?",
+    "options": [
+      "Jallianwala Bagh Massacre",
+      "Chauri Chaura incident",
+      "Death of Bal Gangadhar Tilak",
+      "Simon Commission announcement"
+    ],
+    "answer": 1,
+    "explanation": "The Chauri Chaura incident (February 5, 1922) in Gorakhpur, UP, where a violent mob burned a police station killing 22 policemen, led Gandhi to unilaterally suspend the Non-Cooperation Movement. Gandhi was committed to non-violence and felt the movement had become violent.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_30",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "Gandhi's Dandi March (Salt Satyagraha) started on which date from which location?",
+    "options": [
+      "March 12, 1930 from Sabarmati Ashram",
+      "April 6, 1930 from Sabarmati Ashram",
+      "March 12, 1930 from Dandi",
+      "January 26, 1930 from Ahmedabad"
+    ],
+    "answer": 0,
+    "explanation": "The Dandi March began on March 12, 1930 when Gandhi, with 78 followers, left the Sabarmati Ashram in Ahmedabad. They walked 241 miles (388 km) over 24 days, reaching Dandi on April 5, 1930. Gandhi made salt on April 6, 1930, defying British salt laws.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_31",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Quit India Movement was launched from which location in Bombay on August 8, 1942?",
+    "options": [
+      "Shivaji Park",
+      "Azad Maidan",
+      "Gowalia Tank (August Kranti Maidan)",
+      "Gateway of India"
+    ],
+    "answer": 2,
+    "explanation": "The Quit India Movement was launched by Gandhi at Gowalia Tank in Bombay on August 8, 1942 — now called August Kranti Maidan (August Revolution Ground). Gandhi gave the slogan 'Do or Die' (Karo ya Maro). The entire Congress leadership was arrested the next morning, August 9, 1942.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_32",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "Who hoisted the Congress flag at the Gowalia Tank when Congress leaders were arrested during the Quit India Movement?",
+    "options": [
+      "Jayaprakash Narayan",
+      "Aruna Asaf Ali",
+      "Ram Manohar Lohia",
+      "Sucheta Kripalani"
+    ],
+    "answer": 1,
+    "explanation": "When Congress leaders were arrested on the morning of August 9, 1942, Aruna Asaf Ali hoisted the Congress tricolour at Gowalia Tank (August Kranti Maidan) — a defiant act that became iconic. She became known as the 'Heroine of the Quit India Movement'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_33",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The 'Lal-Bal-Pal' trio of the Extremist phase of the INC refers to which three leaders?",
+    "options": [
+      "Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal",
+      "Lala Lajpat Rai, Bal Gangadhar Tilak, Purushottam Das Tandon",
+      "Lala Hardayal, Bal Gangadhar Tilak, Bipin Chandra Pal",
+      "Lala Lajpat Rai, Bipin Chandra Pal, Aurobindo Ghosh"
+    ],
+    "answer": 0,
+    "explanation": "Lal-Bal-Pal refers to: Lala Lajpat Rai (Punjab), Bal Gangadhar Tilak (Maharashtra), and Bipin Chandra Pal (Bengal). They were the trio that led the Extremist faction of the INC and spearheaded the Swadeshi Movement of 1905-1908.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_34",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Gandhi-Irwin Pact (1931) was a precondition for Gandhi attending which event?",
+    "options": [
+      "First Round Table Conference",
+      "Second Round Table Conference",
+      "Cripps Mission",
+      "Simon Commission"
+    ],
+    "answer": 1,
+    "explanation": "The Gandhi-Irwin Pact was signed on March 5, 1931 between Gandhi and Viceroy Lord Irwin. Gandhi agreed to suspend the Civil Disobedience Movement and attend the Second Round Table Conference in London (September-December 1931). The pact also included release of political prisoners.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_35",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Jallianwala Bagh Massacre took place on which significant date?",
+    "options": [
+      "March 13, 1919",
+      "April 13, 1919",
+      "February 5, 1922",
+      "August 9, 1942"
+    ],
+    "answer": 1,
+    "explanation": "The Jallianwala Bagh Massacre took place on April 13, 1919 — the day of Baisakhi festival. General Reginald Dyer ordered troops to fire on an unarmed crowd gathered in the enclosed garden in Amritsar without warning. The official death toll was 379; the actual number is believed to be over 1000.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_36",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Bal Gangadhar Tilak started the public celebration of Ganeshotsav in which year?",
+    "options": [
+      "1890",
+      "1893",
+      "1896",
+      "1900"
+    ],
+    "answer": 1,
+    "explanation": "Tilak started the public celebration of Ganeshotsav (Ganesh Festival) in 1893 in Pune. He transformed it from a private family occasion into a 10-day public community event to bring together Hindus from all castes for political discussions under the guise of religious celebration.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_37",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Where was Tilak sentenced to six years of transportation and what did he write there?",
+    "options": [
+      "Andaman Islands; Gita Rahasya",
+      "Mandalay, Burma; Gita Rahasya",
+      "Ratnagiri; Hindutva",
+      "Cellular Jail; Maza Pravas"
+    ],
+    "answer": 1,
+    "explanation": "Tilak was sentenced to 6 years of transportation to Mandalay, Burma (1908-1914) for his seditious articles in Kesari. During this imprisonment he wrote 'Gita Rahasya' (Secret of the Gita) — his commentary arguing that the Bhagavad Gita teaches action (Karma Yoga) not renunciation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_38",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Gopal Krishna Gokhale founded which organisation in 1905?",
+    "options": [
+      "Abhinav Bharat Society",
+      "Satyashodhak Samaj",
+      "Servants of India Society",
+      "Prarthana Samaj"
+    ],
+    "answer": 2,
+    "explanation": "Gokhale founded the Servants of India Society in 1905 in Pune. Members took vows of poverty and dedicated their lives to serving India through social work, education, and political activity. Gandhi was deeply influenced by this model when he returned from South Africa.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_39",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Vinayak Damodar Savarkar was sentenced to a total of how many years of transportation to the Andaman Islands?",
+    "options": [
+      "14 years",
+      "25 years",
+      "50 years",
+      "Life imprisonment"
+    ],
+    "answer": 2,
+    "explanation": "Savarkar received two consecutive life sentences of 25 years each — totalling 50 years of transportation to the Cellular Jail, Andaman Islands. This was the harshest sentence ever given to any Indian under British law. He was imprisoned from 1911 to 1921.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_40",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Vasudeo Balwant Phadke is known for which distinction in Maharashtra's freedom struggle?",
+    "options": [
+      "First to use newspapers for political propaganda",
+      "First to start an armed revolt against the British in Maharashtra",
+      "First to organise women fighters",
+      "First to use Satyagraha in Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "Vasudeo Balwant Phadke led the first armed revolt against British rule in Maharashtra in 1879. He is called the 'Father of Armed Revolution in Maharashtra'. He organised the Ramoshi community to fight the British but was captured and exiled to Aden where he died in 1883.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_41",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "The Home Rule League was founded by Tilak in which year and city?",
+    "options": [
+      "April 1916, Pune",
+      "September 1916, Bombay",
+      "April 1916, Nagpur",
+      "January 1916, Pune"
+    ],
+    "answer": 0,
+    "explanation": "Bal Gangadhar Tilak founded the Home Rule League in April 1916 in Pune. Annie Besant founded a separate Home Rule League in September 1916 in Madras. Together they created a powerful movement demanding self-governance within the British Empire, similar to Ireland's demand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_42",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "The Mulshi Satyagraha (1921-1924) was led by Senapati Bapat against which issue?",
+    "options": [
+      "British salt tax",
+      "Construction of a dam displacing local farmers",
+      "Forced recruitment into British army",
+      "Discrimination against untouchables"
+    ],
+    "answer": 1,
+    "explanation": "The Mulshi Satyagraha (1921-1924) was led by Pandurang Mahadev Bapat (Senapati Bapat) against the Tata Power Company's dam construction at Mulshi (Pune district) which would submerge fertile agricultural land and displace local farmers. It was one of India's earliest anti-dam, pro-environment agitations.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_mhi_43",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Which title was given to Bal Gangadhar Tilak by the people, meaning 'accepted by the people as their leader'?",
+    "options": [
+      "Mahatma",
+      "Lokmanya",
+      "Veer",
+      "Deshmukh"
+    ],
+    "answer": 1,
+    "explanation": "The title 'Lokmanya' (meaning 'respected and accepted by the people') was conferred on Bal Gangadhar Tilak by the people of India. He is also called 'Father of Indian Unrest' by British journalist Valentine Chirol and the 'Maker of Modern India'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_mhi_44",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "The Deccan Education Society was founded by Tilak, Agarkar and others in which year?",
+    "options": [
+      "1880",
+      "1884",
+      "1888",
+      "1893"
+    ],
+    "answer": 1,
+    "explanation": "The Deccan Education Society was founded in 1884 by Bal Gangadhar Tilak, Gopal Ganesh Agarkar, Vishnu Shastri Chiplunkar, and others. It established New English School (1880) and Fergusson College (1885) in Pune with the goal of providing quality Western education at affordable cost.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_mhi_45",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "The title 'Mahatma' was conferred on Jyotirao Phule by whom and in which year?",
+    "options": [
+      "Bal Gangadhar Tilak, 1890",
+      "Vithalrao Krishnaji Vandekar, 1888",
+      "Dr. B.R. Ambedkar, 1890",
+      "Mahatma Gandhi, 1920"
+    ],
+    "answer": 1,
+    "explanation": "The title 'Mahatma' was conferred on Jyotirao Phule by Vithalrao Krishnaji Vandekar on May 11, 1888 at a public felicitation in Pune. Phule died on November 28, 1890. Note: Gandhi received the title 'Mahatma' from Rabindranath Tagore — they are different.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_1",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "What is the total geographical area of Maharashtra?",
+    "options": [
+      "3,07,713 sq. km",
+      "3,42,239 sq. km",
+      "3,08,245 sq. km",
+      "1,96,024 sq. km"
+    ],
+    "answer": 0,
+    "explanation": "The total area of Maharashtra is 3,07,713 sq. km, making it the third-largest state in India after Rajasthan and Madhya Pradesh.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_2",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "Which administrative division in Maharashtra has the maximum number of districts?",
+    "options": [
+      "Konkan",
+      "Pune",
+      "Aurangabad (Chhatrapati Sambhajinagar)",
+      "Nagpur"
+    ],
+    "answer": 2,
+    "explanation": "The Aurangabad (Chhatrapati Sambhajinagar) division is the largest by number of districts, comprising 8 districts (Aurangabad, Jalna, Beed, Parbhani, Hingoli, Osmanabad, Latur, Nanded).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_3",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "Which state forms the longest boundary with Maharashtra?",
+    "options": [
+      "Gujarat",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Telangana"
+    ],
+    "answer": 2,
+    "explanation": "Madhya Pradesh forms the longest boundary with Maharashtra, located to the north and sharing borders with districts from Nandurbar to Gondia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_4",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "Which is the highest peak in Maharashtra?",
+    "options": [
+      "Mahabaleshwar",
+      "Salher",
+      "Kalsubai",
+      "Harishchandragad"
+    ],
+    "answer": 2,
+    "explanation": "Kalsubai, located in the Ahmednagar district, is the highest peak in Maharashtra with an elevation of 1,646 meters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_5",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "The Bhor Ghat mountain pass connects which two major cities?",
+    "options": [
+      "Mumbai and Nashik",
+      "Mumbai and Pune",
+      "Karad and Chiplun",
+      "Kolhapur and Ratnagiri"
+    ],
+    "answer": 1,
+    "explanation": "The Bhor Ghat (or Khandala Ghat) connects Mumbai and Pune. Thal Ghat connects Mumbai and Nashik, while Kumbharli Ghat connects Karad and Chiplun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_6",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "Which hill range separates the Godavari and Bhima river basins?",
+    "options": [
+      "Satmala-Ajanta Range",
+      "Harishchandra-Balaghat Range",
+      "Mahadeo Hills",
+      "Satpura Range"
+    ],
+    "answer": 1,
+    "explanation": "The Harishchandra-Balaghat range separates the Godavari basin in the north from the Bhima basin in the south.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_7",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "Which is the largest river basin in Maharashtra?",
+    "options": [
+      "Krishna",
+      "Tapi",
+      "Bhima",
+      "Godavari"
+    ],
+    "answer": 3,
+    "explanation": "The Godavari river basin is the largest in Maharashtra, covering almost 49% of the state's total geographical area.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_8",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "Pranhita, a major tributary of Godavari, is formed by the confluence of which two rivers?",
+    "options": [
+      "Wardha and Wainganga",
+      "Purna and Dudhna",
+      "Mula and Mutha",
+      "Pravara and Mula"
+    ],
+    "answer": 0,
+    "explanation": "Pranhita is formed by the confluence of the Wardha and Wainganga rivers. It is the largest tributary of Godavari by water volume.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_9",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "The famous pilgrim center Pandharpur is located on the banks of which river?",
+    "options": [
+      "Godavari",
+      "Krishna",
+      "Bhima",
+      "Panchganga"
+    ],
+    "answer": 2,
+    "explanation": "Pandharpur is located on the banks of the Bhima river. In this region, the river takes a crescent shape and is locally known as 'Chandrabhaga'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_10",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "Which of the following is a west-flowing river in Maharashtra?",
+    "options": [
+      "Godavari",
+      "Bhima",
+      "Tapi",
+      "Krishna"
+    ],
+    "answer": 2,
+    "explanation": "The Tapi is a major west-flowing river. It flows in a rift valley between the Satpura and Satmala-Ajanta ranges and empties into the Arabian Sea.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_11",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "Which river forms the southern boundary of Maharashtra (separating it from Goa)?",
+    "options": [
+      "Vaitarna",
+      "Savitri",
+      "Terekhol",
+      "Kundalika"
+    ],
+    "answer": 2,
+    "explanation": "The Terekhol river forms the southern-most boundary of Maharashtra, separating the Sindhudurg district from the state of Goa.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_12",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "Why do the Konkan rivers form estuaries instead of deltas?",
+    "options": [
+      "Because they are very long",
+      "Because they flow through deserts",
+      "Because of their short length and steep gradient",
+      "Because they do not carry any silt"
+    ],
+    "answer": 2,
+    "explanation": "Konkan rivers originate in the Sahyadris and flow down steep gradients over short distances. Because of their swift flow, they do not deposit silt at their mouths to form deltas, but rather form estuaries.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_13",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Which place in Maharashtra receives the highest annual rainfall?",
+    "options": [
+      "Mahabaleshwar",
+      "Matheran",
+      "Amboli",
+      "Khandala"
+    ],
+    "answer": 2,
+    "explanation": "Amboli, located in the Sindhudurg district, receives the highest average annual rainfall in Maharashtra (over 7000 mm).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_14",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Which region of Maharashtra falls under the 'Rain Shadow' area?",
+    "options": [
+      "Konkan coast",
+      "Western slopes of Sahyadri",
+      "Eastern slopes of Sahyadri and parts of western plateau",
+      "Eastern Vidarbha"
+    ],
+    "answer": 2,
+    "explanation": "The area immediately east of the Sahyadris (parts of Pune, Satara, Solapur, Ahmednagar) falls in the rain shadow region because the mountains block the moisture-laden South-West monsoon winds.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_15",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "The 'October Heat' phenomenon in Maharashtra is caused by:",
+    "options": [
+      "Early arrival of winter",
+      "High temperature and high humidity after monsoon withdrawal",
+      "Cyclones in the Arabian Sea",
+      "Deforestation in the Sahyadris"
+    ],
+    "answer": 1,
+    "explanation": "After the South-West monsoon withdraws, the skies clear and temperatures rise. Combined with moisture still present in the soil, this leads to oppressive weather known as 'October Heat'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_16",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Black Cotton Soil (Regur) is formed by the weathering of which rock?",
+    "options": [
+      "Granite",
+      "Gneiss",
+      "Basalt",
+      "Limestone"
+    ],
+    "answer": 2,
+    "explanation": "Black cotton soil is formed by the weathering of basalt rock (Deccan Trap) under semi-arid conditions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_17",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Laterite soil is predominantly found in which districts of Maharashtra?",
+    "options": [
+      "Jalgaon and Dhule",
+      "Ratnagiri and Sindhudurg",
+      "Nagpur and Bhandara",
+      "Pune and Ahmednagar"
+    ],
+    "answer": 1,
+    "explanation": "Laterite soil (Jambhi soil) is formed under conditions of high rainfall and temperature. In Maharashtra, it is primarily found in the South Konkan districts of Ratnagiri and Sindhudurg.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_18",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Why is the red and yellow soil of Eastern Vidarbha suitable for paddy (rice) cultivation?",
+    "options": [
+      "It is very deep and black",
+      "It retains water well and the region receives high rainfall",
+      "It is rich in calcium",
+      "It is found in arid regions"
+    ],
+    "answer": 1,
+    "explanation": "The red and yellow soils of Eastern Vidarbha, combined with the high rainfall received from both branches of the monsoon, make the region highly suitable for rice cultivation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_19",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "Which district is known as the 'Rice Bowl' of Maharashtra?",
+    "options": [
+      "Bhandara",
+      "Nashik",
+      "Solapur",
+      "Jalgaon"
+    ],
+    "answer": 0,
+    "explanation": "Bhandara (and Gondia) in Eastern Vidarbha are known as the 'Rice Bowls' of Maharashtra due to extensive paddy cultivation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_20",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "The Jayakwadi Irrigation Project is built on which river?",
+    "options": [
+      "Bhima",
+      "Krishna",
+      "Godavari",
+      "Tapi"
+    ],
+    "answer": 2,
+    "explanation": "The Jayakwadi project (Nath Sagar) is built on the Godavari river at Paithan in Aurangabad district. It is crucial for agriculture in Marathwada.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_21",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "Which of the following districts is famous for Banana cultivation?",
+    "options": [
+      "Nashik",
+      "Jalgaon",
+      "Nagpur",
+      "Ratnagiri"
+    ],
+    "answer": 1,
+    "explanation": "Jalgaon district in the Khandesh region is highly famous for its banana cultivation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_22",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "The major coal-producing region in Maharashtra is located in:",
+    "options": [
+      "Konkan coast",
+      "Wardha river valley",
+      "Godavari basin",
+      "Tapi rift valley"
+    ],
+    "answer": 1,
+    "explanation": "The Wardha river valley in Eastern Vidarbha (Chandrapur, Yavatmal, Nagpur) contains the major non-coking coal deposits in Maharashtra.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_23",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "Surjagarh in Gadchiroli district is famous for the deposits of which mineral?",
+    "options": [
+      "Bauxite",
+      "Manganese",
+      "Iron Ore",
+      "Limestone"
+    ],
+    "answer": 2,
+    "explanation": "Surjagarh in Gadchiroli has rich deposits of high-grade hematite iron ore.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_24",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "Which region in Maharashtra is a leading producer of Manganese?",
+    "options": [
+      "South Konkan",
+      "Western Maharashtra",
+      "Bhandara and Nagpur",
+      "Khandesh"
+    ],
+    "answer": 2,
+    "explanation": "Bhandara and Nagpur (areas like Tumsar and Ramtek) are the leading producers of Manganese in Maharashtra.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_25",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "According to the 2011 Census, which district in Maharashtra had the highest population?",
+    "options": [
+      "Pune",
+      "Mumbai Suburban",
+      "Thane",
+      "Nashik"
+    ],
+    "answer": 2,
+    "explanation": "According to the 2011 Census, Thane was the most populous district (before it was bifurcated to form Palghar in 2014).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_geo_mh_26",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "Why does Ratnagiri district have a sex ratio greater than 1000?",
+    "options": [
+      "High female birth rate",
+      "Out-migration of males to Mumbai for employment",
+      "Low female mortality rate",
+      "Government incentives"
+    ],
+    "answer": 1,
+    "explanation": "Ratnagiri (and Sindhudurg) has a sex ratio skewed in favor of women (1122 in 2011) primarily due to the heavy out-migration of working-age males to the Mumbai metropolitan region for jobs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_27",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "What is the urbanization percentage of Maharashtra as per the 2011 Census?",
+    "options": [
+      "35.2%",
+      "45.2%",
+      "55.2%",
+      "65.2%"
+    ],
+    "answer": 1,
+    "explanation": "According to the 2011 Census, 45.2% of Maharashtra's population lives in urban areas, making it one of the highly urbanized states in India.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_28",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "Which district in Maharashtra has the highest percentage of Scheduled Tribe (ST) population?",
+    "options": [
+      "Gadchiroli",
+      "Nandurbar",
+      "Palghar",
+      "Dhule"
+    ],
+    "answer": 1,
+    "explanation": "Nandurbar district in northern Maharashtra has the highest percentage of Scheduled Tribe population (over 65%).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_geo_mh_29",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "The 'Madia Gond' tribe is primarily concentrated in which region of Maharashtra?",
+    "options": [
+      "Melghat (Amravati)",
+      "Bhamragad (Gadchiroli)",
+      "Dahanu (Palghar)",
+      "Navapur (Nandurbar)"
+    ],
+    "answer": 1,
+    "explanation": "The Madia Gond, a Particularly Vulnerable Tribal Group (PVTG), are heavily concentrated in the dense forests of the Bhamragad region in Gadchiroli district.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_geo_mh_30",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "Which of the following is NOT classified as a Particularly Vulnerable Tribal Group (PVTG) in Maharashtra?",
+    "options": [
+      "Katkari",
+      "Kolam",
+      "Madia Gond",
+      "Bhil"
+    ],
+    "answer": 3,
+    "explanation": "The Bhil tribe is the largest tribal group in Maharashtra but is not classified as a PVTG. The three PVTGs in Maharashtra are Katkari, Kolam, and Madia Gond.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_1",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Dr. Rajendra Prasad",
+      "Dr. B.R. Ambedkar",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "answer": 2,
+    "explanation": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee, which was set up on August 29, 1947, to prepare a draft of the new Constitution.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_2",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "On which date did the Constituent Assembly adopt the Constitution of India?",
+    "options": [
+      "January 26, 1950",
+      "November 26, 1949",
+      "August 15, 1947",
+      "January 24, 1950"
+    ],
+    "answer": 1,
+    "explanation": "The Constitution was adopted and enacted on November 26, 1949. It came into force on January 26, 1950.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_3",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "Who moved the 'Objective Resolution' in the Constituent Assembly which later became the Preamble?",
+    "options": [
+      "Jawaharlal Nehru",
+      "M.N. Roy",
+      "Dr. B.R. Ambedkar",
+      "Dr. Sachchidananda Sinha"
+    ],
+    "answer": 0,
+    "explanation": "Jawaharlal Nehru moved the historic 'Objective Resolution' on December 13, 1946, which laid down the philosophical foundations of the Constitution.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_4",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "Which of the following words were added to the Preamble by the 42nd Constitutional Amendment Act, 1976?",
+    "options": [
+      "Sovereign, Socialist, Secular",
+      "Socialist, Secular, Integrity",
+      "Liberty, Equality, Fraternity",
+      "Justice, Liberty, Equality"
+    ],
+    "answer": 1,
+    "explanation": "The 42nd Amendment Act (1976) added three words to the Preamble: Socialist, Secular, and Integrity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_5",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "In which landmark judgment did the Supreme Court hold that the Preamble is a part of the Constitution?",
+    "options": [
+      "Berubari Union Case (1960)",
+      "Golaknath Case (1967)",
+      "Kesavananda Bharati Case (1973)",
+      "Minerva Mills Case (1980)"
+    ],
+    "answer": 2,
+    "explanation": "In the Kesavananda Bharati Case (1973), the Supreme Court reversed its earlier stand (from the Berubari Case) and held that the Preamble IS an integral part of the Constitution.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_6",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "The ideals of 'Liberty, Equality, and Fraternity' in our Preamble have been taken from which revolution?",
+    "options": [
+      "Russian Revolution",
+      "French Revolution",
+      "American Revolution",
+      "Irish Revolution"
+    ],
+    "answer": 1,
+    "explanation": "The ideals of Liberty, Equality, and Fraternity are inspired by the French Revolution (1789-1799). The ideal of Justice (social, economic, political) is taken from the Russian Revolution.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_7",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "Which Article of the Indian Constitution abolishes the practice of Untouchability?",
+    "options": [
+      "Article 14",
+      "Article 15",
+      "Article 16",
+      "Article 17"
+    ],
+    "answer": 3,
+    "explanation": "Article 17 explicitly abolishes 'untouchability' and forbids its practice in any form. It is one of the few absolute rights without any exceptions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_8",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "Which of the following Fundamental Rights cannot be suspended even during a National Emergency?",
+    "options": [
+      "Articles 14 and 15",
+      "Articles 19 and 20",
+      "Articles 20 and 21",
+      "Articles 21 and 22"
+    ],
+    "answer": 2,
+    "explanation": "As per the 44th Amendment Act, the rights guaranteed by Article 20 (protection in respect of conviction for offences) and Article 21 (right to life and personal liberty) cannot be suspended during a National Emergency.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_9",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "The Right to Property was removed from the list of Fundamental Rights by which Constitutional Amendment?",
+    "options": [
+      "42nd Amendment",
+      "44th Amendment",
+      "86th Amendment",
+      "73rd Amendment"
+    ],
+    "answer": 1,
+    "explanation": "The 44th Constitutional Amendment Act of 1978 deleted the Right to Property (Article 31) from Part III and made it a legal right under Article 300A in Part XII.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_10",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "The concept of Directive Principles of State Policy (DPSP) is borrowed from the constitution of which country?",
+    "options": [
+      "USA",
+      "USSR",
+      "Ireland",
+      "Britain"
+    ],
+    "answer": 2,
+    "explanation": "The DPSP in Part IV of the Indian Constitution is borrowed from the Irish Constitution (which had copied it from the Spanish Constitution).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_11",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "Which committee recommended the inclusion of Fundamental Duties in the Constitution?",
+    "options": [
+      "Sarkaria Commission",
+      "Swaran Singh Committee",
+      "Balwant Rai Mehta Committee",
+      "Kothari Commission"
+    ],
+    "answer": 1,
+    "explanation": "The Sardar Swaran Singh Committee (1976) recommended the inclusion of a separate chapter on Fundamental Duties, which led to the 42nd Amendment Act adding Part IVA.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_12",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "Which Article under DPSP directs the State to organize village panchayats?",
+    "options": [
+      "Article 39",
+      "Article 40",
+      "Article 44",
+      "Article 50"
+    ],
+    "answer": 1,
+    "explanation": "Article 40 (a Gandhian principle) directs the State to take steps to organize village panchayats and endow them with necessary powers to function as units of self-government.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_13",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "question": "What is the minimum age required to become the President of India?",
+    "options": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "40 years"
+    ],
+    "answer": 2,
+    "explanation": "According to Article 58, a candidate must have completed the age of 35 years to be eligible for election as the President of India.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_14",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "question": "Who has the power to decide whether a particular bill is a Money Bill or not?",
+    "options": [
+      "The President",
+      "The Finance Minister",
+      "The Prime Minister",
+      "The Speaker of Lok Sabha"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 110(3), if any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the Lok Sabha thereon shall be final.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_15",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "question": "Which of the following members do NOT participate in the election of the President?",
+    "options": [
+      "Elected members of Lok Sabha",
+      "Elected members of Rajya Sabha",
+      "Nominated members of Rajya Sabha",
+      "Elected members of State Legislative Assemblies"
+    ],
+    "answer": 2,
+    "explanation": "Only the 'elected' members of Parliament and State Assemblies form the Electoral College. Nominated members of the Rajya Sabha (and state councils) do not vote in the Presidential election.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_16",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "question": "Under which Article can the Governor issue ordinances when the State Legislature is not in session?",
+    "options": [
+      "Article 123",
+      "Article 213",
+      "Article 161",
+      "Article 200"
+    ],
+    "answer": 1,
+    "explanation": "Article 213 empowers the Governor to promulgate Ordinances during recess of the legislature. (Article 123 gives this same power to the President).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_17",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "question": "What is the total number of members in the Maharashtra Legislative Assembly (Vidhan Sabha)?",
+    "options": [
+      "288",
+      "78",
+      "250",
+      "550"
+    ],
+    "answer": 0,
+    "explanation": "The Maharashtra Legislative Assembly has a total strength of 288 elected members.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_18",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "question": "In the State Legislative Council, what fraction of members are elected by graduates of three years standing?",
+    "options": [
+      "1/3rd",
+      "1/6th",
+      "1/12th",
+      "1/10th"
+    ],
+    "answer": 2,
+    "explanation": "1/12th of the members of the Legislative Council are elected by electorates consisting of graduates of at least three years standing residing in the state.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_19",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "Which committee was the first to recommend constitutional status for Panchayat Raj institutions?",
+    "options": [
+      "Balwant Rai Mehta Committee",
+      "Ashok Mehta Committee",
+      "G.V.K. Rao Committee",
+      "L.M. Singhvi Committee"
+    ],
+    "answer": 3,
+    "explanation": "The L.M. Singhvi Committee (1986) was the first to explicitly recommend that Panchayat Raj institutions should be constitutionally recognized, protected, and preserved.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_20",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "Under the 73rd Amendment, what is the minimum percentage of seats reserved for women in Panchayats?",
+    "options": [
+      "25%",
+      "33% (One-third)",
+      "50% (One-half)",
+      "10%"
+    ],
+    "answer": 1,
+    "explanation": "Article 243D mandates that not less than one-third (33%) of the total number of seats to be filled by direct election in every Panchayat shall be reserved for women. However, states like Maharashtra have voluntarily increased this to 50%.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_21",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "National Panchayati Raj Day is celebrated in India on which date?",
+    "options": [
+      "April 24",
+      "January 26",
+      "October 2",
+      "May 1"
+    ],
+    "answer": 0,
+    "explanation": "National Panchayati Raj Day is celebrated on April 24, because the 73rd Constitutional Amendment Act came into force on April 24, 1993.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_polity_22",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "Who is the administrative head of a Zilla Parishad in Maharashtra?",
+    "options": [
+      "Zilla Parishad President (Adhyaksha)",
+      "District Collector",
+      "Chief Executive Officer (CEO)",
+      "Block Development Officer (BDO)"
+    ],
+    "answer": 2,
+    "explanation": "The administrative head of the Zilla Parishad is the Chief Executive Officer (CEO), who is usually an IAS officer appointed by the State Government. The President is the political/elected head.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_polity_23",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "The Panchayat Raj system in Maharashtra is primarily based on the recommendations of which committee?",
+    "options": [
+      "Vasantrao Naik Committee",
+      "L.N. Bongirwar Committee",
+      "P.B. Patil Committee",
+      "Balwant Rai Mehta Committee"
+    ],
+    "answer": 0,
+    "explanation": "While Balwant Rai Mehta provided the national framework, Maharashtra adopted its specific Panchayat system (where Zilla Parishad is the most powerful tier) based on the Vasantrao Naik Committee report of 1960.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_polity_24",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "Who acts as the secretary to the Gram Panchayat in Maharashtra?",
+    "options": [
+      "Sarpanch",
+      "Talathi",
+      "Gram Sevak",
+      "BDO"
+    ],
+    "answer": 2,
+    "explanation": "The Gram Sevak acts as the secretary of the Gram Panchayat. He is an employee of the Zilla Parishad and is responsible for maintaining village records and accounts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_1",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "The First Five Year Plan of India was based on which economic model?",
+    "options": [
+      "Mahalanobis Model",
+      "Harrod-Domar Model",
+      "Gadgil Model",
+      "Rao-Manmohan Model"
+    ],
+    "answer": 1,
+    "explanation": "The First Five Year Plan (1951-1956) was based on the Harrod-Domar model and focused primarily on the development of the primary sector (agriculture).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_2",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "During which Five Year Plan was the slogan 'Garibi Hatao' introduced?",
+    "options": [
+      "Third Plan",
+      "Fourth Plan",
+      "Fifth Plan",
+      "Sixth Plan"
+    ],
+    "answer": 2,
+    "explanation": "The slogan 'Garibi Hatao' (Eradicate Poverty) was introduced by Indira Gandhi during the Fifth Five Year Plan (1974-1978).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_3",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "The 'Plan Holiday' in India refers to the period between:",
+    "options": [
+      "1966-1969",
+      "1978-1980",
+      "1990-1992",
+      "1962-1965"
+    ],
+    "answer": 0,
+    "explanation": "Due to the failure of the Third Plan (due to wars and drought), the government declared 'Plan Holidays' for three years from 1966 to 1969, during which annual plans were made.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_4",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "Who is the Chairperson of the NITI Aayog?",
+    "options": [
+      "The President of India",
+      "The Finance Minister",
+      "The Prime Minister of India",
+      "A designated Cabinet Minister"
+    ],
+    "answer": 2,
+    "explanation": "The Prime Minister of India serves as the ex-officio Chairperson of the NITI Aayog.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_5",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "Which of the following bodies was replaced by the NITI Aayog?",
+    "options": [
+      "Finance Commission",
+      "National Development Council",
+      "Planning Commission",
+      "Inter-State Council"
+    ],
+    "answer": 2,
+    "explanation": "NITI Aayog replaced the 65-year-old Planning Commission on January 1, 2015.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_6",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "Which of the following is NOT a function of NITI Aayog?",
+    "options": [
+      "Fostering cooperative federalism",
+      "Designing strategic policy frameworks",
+      "Allocating funds to states and ministries",
+      "Developing the Aspirational Districts Programme"
+    ],
+    "answer": 2,
+    "explanation": "Unlike the Planning Commission, NITI Aayog is purely a 'Think Tank' and does NOT have the power to allocate funds. That power now rests with the Ministry of Finance.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_eco_7",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "Which poverty estimation committee shifted the focus from purely calorie-based estimation to a broader consumption expenditure basket?",
+    "options": [
+      "Alagh Committee",
+      "Lakdawala Committee",
+      "Tendulkar Committee",
+      "Rangarajan Committee"
+    ],
+    "answer": 2,
+    "explanation": "The Suresh Tendulkar Committee (2009) shifted the poverty estimation methodology from being purely calorie-based to including expenditure on health, education, and clothing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_8",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "According to the Rangarajan Committee (2014), what was the poverty rate in India in 2011-12?",
+    "options": [
+      "21.9%",
+      "29.5%",
+      "37.2%",
+      "42.0%"
+    ],
+    "answer": 1,
+    "explanation": "The Rangarajan Committee estimated India's poverty at 29.5% for 2011-12, which was higher than the Tendulkar Committee's estimate of 21.9%.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_eco_9",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "What does the Lorenz Curve measure?",
+    "options": [
+      "Inflation rate over time",
+      "Unemployment relative to GDP",
+      "Income inequality within a population",
+      "Poverty line threshold"
+    ],
+    "answer": 2,
+    "explanation": "The Lorenz Curve is a graphical representation of income distribution or wealth distribution. It is used to measure relative poverty and income inequality.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_10",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "When more people are engaged in an agricultural job than actually required, and their marginal productivity is zero, it is called:",
+    "options": [
+      "Frictional Unemployment",
+      "Structural Unemployment",
+      "Disguised Unemployment",
+      "Cyclical Unemployment"
+    ],
+    "answer": 2,
+    "explanation": "Disguised unemployment occurs when excess labor is employed, meaning their removal would not affect total output. It is rampant in Indian agriculture.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_11",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "Unemployment caused by a mismatch between the skills workers have and the skills demanded by employers is called:",
+    "options": [
+      "Seasonal Unemployment",
+      "Structural Unemployment",
+      "Frictional Unemployment",
+      "Disguised Unemployment"
+    ],
+    "answer": 1,
+    "explanation": "Structural unemployment happens due to structural changes in the economy, such as technological advancements that make older skills obsolete.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_12",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "Which type of unemployment is generally considered a normal part of a dynamic economy and occurs when people are between jobs?",
+    "options": [
+      "Frictional Unemployment",
+      "Cyclical Unemployment",
+      "Structural Unemployment",
+      "Seasonal Unemployment"
+    ],
+    "answer": 0,
+    "explanation": "Frictional unemployment (or search unemployment) is temporary and occurs when workers are transitioning between jobs or entering the labor market.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_13",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "question": "In which year was the Reserve Bank of India nationalized?",
+    "options": [
+      "1935",
+      "1947",
+      "1949",
+      "1969"
+    ],
+    "answer": 2,
+    "explanation": "The RBI was established in 1935 but it was nationalized on January 1, 1949, after independence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_14",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "question": "To control high inflation in the economy, what action should the RBI generally take?",
+    "options": [
+      "Decrease the Repo Rate",
+      "Increase the Cash Reserve Ratio (CRR)",
+      "Buy government securities in the open market",
+      "Decrease the Statutory Liquidity Ratio (SLR)"
+    ],
+    "answer": 1,
+    "explanation": "Increasing the CRR forces banks to keep more cash with the RBI, leaving them with less money to lend. This reduces money supply and helps control inflation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_eco_15",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "question": "Which of the following is a qualitative (selective) tool of monetary policy?",
+    "options": [
+      "Repo Rate",
+      "Open Market Operations (OMO)",
+      "Cash Reserve Ratio (CRR)",
+      "Margin Requirements"
+    ],
+    "answer": 3,
+    "explanation": "Margin requirements, moral suasion, and priority sector lending are qualitative tools. CRR, SLR, Repo Rate, and OMO are quantitative tools.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_16",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "How is the 'Fiscal Deficit' defined?",
+    "options": [
+      "Revenue Expenditure minus Revenue Receipts",
+      "Total Expenditure minus Total Receipts excluding borrowings",
+      "Total Expenditure minus Total Receipts including borrowings",
+      "Fiscal Deficit minus Interest Payments"
+    ],
+    "answer": 1,
+    "explanation": "Fiscal Deficit is the total borrowing requirement of the government. It is calculated as Total Expenditure minus Total Receipts (excluding borrowings).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_17",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "What does a 'Zero Primary Deficit' indicate?",
+    "options": [
+      "The government is not borrowing any money.",
+      "The government's revenue exactly matches its expenditure.",
+      "The government is borrowing just enough to pay the interest on its past debts.",
+      "The government has a surplus budget."
+    ],
+    "answer": 2,
+    "explanation": "Primary Deficit = Fiscal Deficit - Interest Payments. If Primary Deficit is zero, it means the entire Fiscal Deficit (current borrowing) is going solely toward paying interest on old debts.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_eco_18",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "Which of the following is classified as a Capital Receipt for the government?",
+    "options": [
+      "Income Tax collection",
+      "Dividends from Public Sector Undertakings (PSUs)",
+      "Proceeds from Disinvestment (selling PSU shares)",
+      "Fees and Fines collected by the government"
+    ],
+    "answer": 2,
+    "explanation": "Disinvestment involves the sale of government assets (shares of PSUs). Since it reduces assets, it is classified as a Capital Receipt. Taxes, dividends, and fines are Revenue Receipts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_19",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "Which Constitutional Amendment Act paved the way for the implementation of the Goods and Services Tax (GST)?",
+    "options": [
+      "100th Amendment",
+      "101st Amendment",
+      "102nd Amendment",
+      "103rd Amendment"
+    ],
+    "answer": 1,
+    "explanation": "The 101st Constitutional Amendment Act, 2016, introduced the GST system in India, which came into effect on July 1, 2017.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_20",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "Under the 15th Finance Commission recommendations, what percentage of the divisible pool of central taxes is devolved to the states?",
+    "options": [
+      "32%",
+      "41%",
+      "42%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "The 15th Finance Commission (chaired by N.K. Singh) recommended a vertical devolution of 41% to the states, down from 42% in the 14th FC to account for the new UTs of J&K and Ladakh.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_21",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "Which of the following items is currently EXCLUDED from the GST framework?",
+    "options": [
+      "Gold and Jewelry",
+      "Electronic Goods",
+      "Petroleum Crude and Motor Spirit (Petrol)",
+      "Restaurant Services"
+    ],
+    "answer": 2,
+    "explanation": "Petroleum products (crude, petrol, diesel, ATF, natural gas) and alcoholic liquor for human consumption are currently kept outside the purview of GST.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_22",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "question": "Who was the Finance Minister of India during the implementation of the LPG Reforms in 1991?",
+    "options": [
+      "P.V. Narasimha Rao",
+      "Pranab Mukherjee",
+      "Dr. Manmohan Singh",
+      "P. Chidambaram"
+    ],
+    "answer": 2,
+    "explanation": "Dr. Manmohan Singh was the Finance Minister in the government of Prime Minister P.V. Narasimha Rao when the historic 1991 economic reforms were introduced.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_eco_23",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "question": "The 'Privatization' pillar of the 1991 reforms primarily involved:",
+    "options": [
+      "Increasing government control over industries",
+      "Disinvestment of Public Sector Undertakings (PSUs)",
+      "Banning foreign direct investment",
+      "Nationalizing private banks"
+    ],
+    "answer": 1,
+    "explanation": "Privatization involved reducing the role of the public sector. A key method was 'Disinvestment', which means selling government equity in PSUs to the private sector.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_eco_24",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "question": "The immediate trigger for the 1991 economic reforms in India was:",
+    "options": [
+      "A severe drought affecting agriculture",
+      "A severe Balance of Payments (BoP) crisis",
+      "The stock market scam of 1992",
+      "The devaluation of the US Dollar"
+    ],
+    "answer": 1,
+    "explanation": "The immediate trigger was a severe Balance of Payments crisis where India's foreign exchange reserves were only enough to cover 2-3 weeks of imports.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_1",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "Which of the following blood vessels carries deoxygenated blood from the heart to the lungs?",
+    "options": [
+      "Aorta",
+      "Pulmonary Vein",
+      "Pulmonary Artery",
+      "Vena Cava"
+    ],
+    "answer": 2,
+    "explanation": "The pulmonary artery is the only artery in the human body that carries deoxygenated blood (from the right ventricle of the heart to the lungs).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_2",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "What is the primary function of white blood cells (Leukocytes)?",
+    "options": [
+      "To carry oxygen to cells",
+      "To help in blood clotting",
+      "To protect the body against infections",
+      "To provide nutrients to the brain"
+    ],
+    "answer": 2,
+    "explanation": "White blood cells act as the body's defense mechanism, fighting off infections and foreign invaders.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_3",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "Which part of the heart acts as the natural pacemaker?",
+    "options": [
+      "AV Node",
+      "SA Node",
+      "Bundle of His",
+      "Purkinje Fibers"
+    ],
+    "answer": 1,
+    "explanation": "The Sinoatrial (SA) node, located in the right atrium, generates the electrical impulses that control the heart rate, acting as the natural pacemaker.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_sci_4",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "In the human digestive system, where does the digestion of proteins begin?",
+    "options": [
+      "Mouth",
+      "Esophagus",
+      "Stomach",
+      "Small Intestine"
+    ],
+    "answer": 2,
+    "explanation": "Protein digestion begins in the stomach, where the enzyme pepsin breaks down proteins into smaller peptides in an acidic environment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_5",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "What is the main function of Bile secreted by the liver?",
+    "options": [
+      "Digestion of proteins",
+      "Emulsification of fats",
+      "Absorption of water",
+      "Breakdown of carbohydrates"
+    ],
+    "answer": 1,
+    "explanation": "Bile contains no digestive enzymes; its primary role is to emulsify large fat globules into smaller droplets, making it easier for lipase enzymes to digest them.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_6",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "Which enzyme present in human saliva begins the digestion of starch?",
+    "options": [
+      "Lipase",
+      "Trypsin",
+      "Pepsin",
+      "Salivary Amylase"
+    ],
+    "answer": 3,
+    "explanation": "Salivary amylase (also known as ptyalin) is secreted in the mouth and begins the chemical breakdown of starch into simpler sugars like maltose.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_7",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "A deficiency of Vitamin C causes which of the following diseases?",
+    "options": [
+      "Scurvy",
+      "Rickets",
+      "Night Blindness",
+      "Beri-Beri"
+    ],
+    "answer": 0,
+    "explanation": "A deficiency in Vitamin C (Ascorbic Acid) causes scurvy, characterized by bleeding gums and poor wound healing.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_8",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Which of the following is a fat-soluble vitamin?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin B12"
+    ],
+    "answer": 2,
+    "explanation": "Vitamins A, D, E, and K are fat-soluble vitamins. Vitamins B (complex) and C are water-soluble.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_9",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Pernicious anemia is caused by the deficiency of which vitamin?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B3",
+      "Vitamin B9",
+      "Vitamin B12"
+    ],
+    "answer": 3,
+    "explanation": "A deficiency of Vitamin B12 (Cyanocobalamin) leads to pernicious anemia, a condition where the body cannot absorb enough B12 from the GI tract to make healthy red blood cells.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_sci_10",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Dengue fever is caused by a virus and transmitted by which mosquito?",
+    "options": [
+      "Female Anopheles",
+      "Culex",
+      "Aedes aegypti",
+      "Mansonia"
+    ],
+    "answer": 2,
+    "explanation": "Dengue is transmitted by the bite of an infected Aedes aegypti mosquito, which usually bites during the daytime.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_11",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Which of the following diseases is caused by a bacterium?",
+    "options": [
+      "Malaria",
+      "Tuberculosis (TB)",
+      "Polio",
+      "Rabies"
+    ],
+    "answer": 1,
+    "explanation": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis. Malaria is caused by a protozoan, while Polio and Rabies are viral diseases.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_12",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Hemophilia is a disease where blood fails to clot properly. What type of disease is it?",
+    "options": [
+      "Bacterial",
+      "Viral",
+      "Nutritional Deficiency",
+      "Genetic"
+    ],
+    "answer": 3,
+    "explanation": "Hemophilia is an inherited genetic disorder (usually sex-linked) that impairs the body's ability to make blood clots.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_13",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "When a fast-moving bus suddenly stops, passengers are thrown forward. This is explained by:",
+    "options": [
+      "Newton's First Law of Motion",
+      "Newton's Second Law of Motion",
+      "Newton's Third Law of Motion",
+      "Law of Conservation of Momentum"
+    ],
+    "answer": 0,
+    "explanation": "This is due to the inertia of motion (Newton's First Law). The lower body stops with the bus, but the upper body tends to remain in motion.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_14",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "Where is the value of 'g' (acceleration due to gravity) maximum on Earth?",
+    "options": [
+      "At the equator",
+      "At the poles",
+      "At the center of the Earth",
+      "At the top of Mount Everest"
+    ],
+    "answer": 1,
+    "explanation": "Because the Earth is an oblate spheroid (flattened at the poles), the surface at the poles is closer to the center of the Earth, making gravity slightly stronger there than at the equator.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_15",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "If an object is taken from the Earth to the Moon, its:",
+    "options": [
+      "Mass and weight both decrease",
+      "Mass remains the same, but weight decreases",
+      "Mass decreases, but weight remains the same",
+      "Mass and weight both remain the same"
+    ],
+    "answer": 1,
+    "explanation": "Mass is a constant measure of matter and does not change. Weight depends on gravity, which is 1/6th on the Moon, so the weight decreases.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_16",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "Which of the following does NOT require a medium to travel?",
+    "options": [
+      "Sound waves",
+      "Water waves",
+      "Light waves",
+      "Seismic waves"
+    ],
+    "answer": 2,
+    "explanation": "Light waves are electromagnetic waves and can travel through a vacuum. Sound, water, and seismic waves are mechanical and require a medium.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_17",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "The pitch of a sound depends primarily on its:",
+    "options": [
+      "Amplitude",
+      "Frequency",
+      "Speed",
+      "Wavelength"
+    ],
+    "answer": 1,
+    "explanation": "The pitch of a sound is determined by the frequency of the sound wave. Higher frequency results in a higher pitch.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_18",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "SONAR uses which type of waves to measure the depth of the ocean?",
+    "options": [
+      "Infrasonic waves",
+      "Radio waves",
+      "Ultrasonic waves",
+      "Microwaves"
+    ],
+    "answer": 2,
+    "explanation": "SONAR (Sound Navigation and Ranging) uses ultrasonic waves (sound waves above 20,000 Hz) to detect objects and measure distances underwater.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_sci_19",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "question": "The optical fiber works on the principle of:",
+    "options": [
+      "Refraction",
+      "Total Internal Reflection",
+      "Scattering",
+      "Interference"
+    ],
+    "answer": 1,
+    "explanation": "Optical fibers rely on Total Internal Reflection to transmit light signals over long distances with minimal loss.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_20",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "question": "A person suffering from Myopia (near-sightedness) should use spectacles with which type of lens?",
+    "options": [
+      "Convex lens",
+      "Concave lens",
+      "Cylindrical lens",
+      "Bifocal lens"
+    ],
+    "answer": 1,
+    "explanation": "Myopia occurs when the eyeball is too long, causing images to form in front of the retina. A diverging (concave) lens corrects this by spreading the light before it enters the eye.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_21",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "question": "Why does the sky appear blue?",
+    "options": [
+      "Due to reflection of the ocean",
+      "Due to refraction of light in the atmosphere",
+      "Due to scattering of light by atmospheric particles",
+      "Due to total internal reflection"
+    ],
+    "answer": 2,
+    "explanation": "The sky appears blue because molecules in the Earth's atmosphere scatter the shorter, blue wavelengths of sunlight more efficiently than the longer, red wavelengths.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_22",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "question": "Which subatomic particle has no electrical charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Positron"
+    ],
+    "answer": 2,
+    "explanation": "Neutrons are neutral subatomic particles located in the nucleus of an atom.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_sci_23",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "question": "What is the chemical name for Baking Soda?",
+    "options": [
+      "Sodium Carbonate",
+      "Sodium Bicarbonate",
+      "Calcium Carbonate",
+      "Sodium Hydroxide"
+    ],
+    "answer": 1,
+    "explanation": "The chemical name for Baking Soda is Sodium Bicarbonate (NaHCO3). Washing soda is Sodium Carbonate.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_sci_24",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "question": "If a solution turns red litmus paper blue, its pH is likely to be:",
+    "options": [
+      "Less than 7",
+      "Exactly 7",
+      "Greater than 7",
+      "Zero"
+    ],
+    "answer": 2,
+    "explanation": "Bases turn red litmus paper blue. On the pH scale, basic (alkaline) solutions have a pH greater than 7.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_1",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "question": "In an ecosystem, the flow of energy is always:",
+    "options": [
+      "Bidirectional",
+      "Unidirectional",
+      "Cyclic",
+      "Multidirectional"
+    ],
+    "answer": 1,
+    "explanation": "The flow of energy is strictly unidirectional (one-way). It flows from the sun to producers and then to consumers, and cannot flow back.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_2",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "question": "According to Lindeman's 10% law, if a producer has 10,000 J of energy, how much energy will reach the secondary consumer?",
+    "options": [
+      "10,000 J",
+      "1,000 J",
+      "100 J",
+      "10 J"
+    ],
+    "answer": 2,
+    "explanation": "Producer (10,000 J) -> Primary Consumer gets 10% (1,000 J) -> Secondary Consumer gets 10% of that (100 J).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_3",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "question": "Which of the following ecological pyramids is ALWAYS upright?",
+    "options": [
+      "Pyramid of Number",
+      "Pyramid of Biomass",
+      "Pyramid of Energy",
+      "Both Biomass and Energy"
+    ],
+    "answer": 2,
+    "explanation": "The Pyramid of Energy is always upright because energy is always lost as heat at each step (10% law), so a higher trophic level can never have more energy than a lower one.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_4",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "question": "Which is the oldest and largest National Park in Maharashtra?",
+    "options": [
+      "Sanjay Gandhi National Park",
+      "Tadoba National Park",
+      "Pench National Park",
+      "Navegaon National Park"
+    ],
+    "answer": 1,
+    "explanation": "Tadoba National Park, located in the Chandrapur district, was created in 1955 and is the oldest and largest in the state.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_5",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "question": "The Kaas Plateau, a UNESCO World Heritage Site known for its seasonal flowers, is located in which district of Maharashtra?",
+    "options": [
+      "Pune",
+      "Satara",
+      "Kolhapur",
+      "Ratnagiri"
+    ],
+    "answer": 1,
+    "explanation": "The Kaas Plateau (Kaas Pathar) is situated in the Western Ghats in the Satara district of Maharashtra.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_6",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "question": "Which of the following is an example of In-situ conservation?",
+    "options": [
+      "Zoological Park",
+      "Botanical Garden",
+      "Seed Bank",
+      "Biosphere Reserve"
+    ],
+    "answer": 3,
+    "explanation": "In-situ (on-site) conservation means protecting species in their natural habitat. Biosphere Reserves, National Parks, and Sanctuaries are examples.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_7",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "Which of the following gases is NOT considered a major greenhouse gas?",
+    "options": [
+      "Carbon Dioxide",
+      "Methane",
+      "Nitrogen",
+      "Nitrous Oxide"
+    ],
+    "answer": 2,
+    "explanation": "Nitrogen (N2) makes up 78% of the atmosphere but is not a greenhouse gas because it does not absorb infrared radiation. CO2, CH4, and N2O are greenhouse gases.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_8",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "The Montreal Protocol (1987) was signed primarily to address which environmental issue?",
+    "options": [
+      "Global Warming",
+      "Ozone Layer Depletion",
+      "Biodiversity Loss",
+      "Marine Pollution"
+    ],
+    "answer": 1,
+    "explanation": "The Montreal Protocol is an international treaty designed to protect the ozone layer by phasing out the production of numerous substances (like CFCs) that are responsible for ozone depletion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_9",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "Under the Paris Agreement, countries are required to submit voluntary emission reduction targets known as:",
+    "options": [
+      "Binding Emission Quotas (BEQs)",
+      "Clean Development Mechanisms (CDMs)",
+      "Nationally Determined Contributions (NDCs)",
+      "Joint Implementation Plans (JIPs)"
+    ],
+    "answer": 2,
+    "explanation": "Unlike the Kyoto Protocol, the Paris Agreement relies on voluntary pledges from all countries called Nationally Determined Contributions (NDCs).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_env_10",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "A high Biological Oxygen Demand (BOD) in a water body indicates that:",
+    "options": [
+      "The water is highly polluted with organic matter",
+      "The water is very pure and clean",
+      "There is an excess of dissolved oxygen",
+      "There are no bacteria in the water"
+    ],
+    "answer": 0,
+    "explanation": "High BOD means that there is a lot of organic matter (like sewage) in the water, requiring bacteria to consume a large amount of oxygen to break it down. This depletes the water's oxygen levels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_11",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "The phenomenon of nutrient enrichment (like nitrates and phosphates) in a water body leading to algal blooms is called:",
+    "options": [
+      "Biomagnification",
+      "Eutrophication",
+      "Acidification",
+      "Salinization"
+    ],
+    "answer": 1,
+    "explanation": "Eutrophication is the excessive growth of algae due to nutrient runoff. When the algae die, decomposition depletes the water of oxygen, creating dead zones.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_12",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "Which of the following is a primary air pollutant?",
+    "options": [
+      "Ground-level Ozone (O3)",
+      "Sulfur Dioxide (SO2)",
+      "Peroxyacetyl nitrate (PAN)",
+      "Photochemical Smog"
+    ],
+    "answer": 1,
+    "explanation": "SO2 is emitted directly into the air from sources like burning coal. Ozone, PAN, and Smog are secondary pollutants formed by chemical reactions in the atmosphere.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_env_13",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "In which year was the Environment (Protection) Act enacted in India?",
+    "options": [
+      "1972",
+      "1981",
+      "1986",
+      "2002"
+    ],
+    "answer": 2,
+    "explanation": "The Environment (Protection) Act was enacted in 1986, largely as a legislative response to the Bhopal Gas Tragedy of 1984.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_14",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "The Wildlife (Protection) Act of 1972 initially contained how many schedules to classify the protection status of plants and animals?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The original act had 6 schedules. Schedule I and Part II of Schedule II provided absolute protection. (It was reduced to 4 schedules in the 2022 amendment).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_15",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "The concept of 'Extended Producer Responsibility' (EPR) in India is most strongly associated with the management of which type of waste?",
+    "options": [
+      "Biomedical Waste",
+      "Municipal Solid Waste",
+      "E-Waste",
+      "Agricultural Waste"
+    ],
+    "answer": 2,
+    "explanation": "EPR is a key feature of the E-Waste (Management) Rules, 2016, holding electronics manufacturers responsible for the end-of-life disposal and recycling of their products.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_16",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "question": "Which of the following organisms represents a 'Producer' in a terrestrial ecosystem?",
+    "options": [
+      "Fungi",
+      "Earthworm",
+      "Grass",
+      "Grasshopper"
+    ],
+    "answer": 2,
+    "explanation": "Producers (autotrophs) like grass and trees synthesize their own food using sunlight. Fungi and earthworms are decomposers/detritivores, while grasshoppers are consumers.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_17",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "question": "What is the State Animal of Maharashtra?",
+    "options": [
+      "Bengal Tiger",
+      "Indian Giant Squirrel (Shekru)",
+      "Indian Rhino",
+      "Blackbuck"
+    ],
+    "answer": 1,
+    "explanation": "The Indian Giant Squirrel, locally known as 'Shekru', is the state animal of Maharashtra, commonly found in the Bhimashankar Wildlife Sanctuary.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_env_18",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "In which layer of the atmosphere is the protective Ozone Layer located?",
+    "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "answer": 1,
+    "explanation": "The protective 'good' ozone layer is located in the stratosphere, approximately 10 to 50 km above the Earth's surface.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_19",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "Minamata disease in Japan was caused by the consumption of fish contaminated with which heavy metal?",
+    "options": [
+      "Lead",
+      "Cadmium",
+      "Mercury",
+      "Arsenic"
+    ],
+    "answer": 2,
+    "explanation": "Minamata disease is a severe neurological syndrome caused by methylmercury poisoning. This is a classic example of biomagnification in a food chain.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_env_20",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "Which Constitutional Article (DPSP) directs the State to protect and improve the environment and safeguard forests and wildlife?",
+    "options": [
+      "Article 40",
+      "Article 44",
+      "Article 48A",
+      "Article 51A(g)"
+    ],
+    "answer": 2,
+    "explanation": "Article 48A is a Directive Principle of State Policy added by the 42nd Amendment. Article 51A(g) is a Fundamental Duty for citizens.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_21",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "The National Biodiversity Authority (NBA) was established under the Biological Diversity Act, 2002. Where is it headquartered?",
+    "options": [
+      "New Delhi",
+      "Dehradun",
+      "Chennai",
+      "Bengaluru"
+    ],
+    "answer": 2,
+    "explanation": "The National Biodiversity Authority (NBA) was established in 2003 to implement the Biological Diversity Act, and its headquarters is located in Chennai, Tamil Nadu.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_env_22",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "Which two gases are the primary contributors to Acid Rain?",
+    "options": [
+      "CO2 and CO",
+      "SO2 and NOx",
+      "CFCs and CH4",
+      "O3 and N2O"
+    ],
+    "answer": 1,
+    "explanation": "Sulfur Dioxide (SO2) and Nitrogen Oxides (NOx) react with water vapor in the atmosphere to form sulfuric acid and nitric acid, leading to acid rain.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_env_23",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "What does the 'Clean Development Mechanism' (CDM) under the Kyoto Protocol allow developed countries to do?",
+    "options": [
+      "Ignore their emission targets",
+      "Invest in emission-reduction projects in developing countries to earn carbon credits",
+      "Export hazardous waste to developing countries",
+      "Subsidize fossil fuels"
+    ],
+    "answer": 1,
+    "explanation": "The CDM allows a country with an emission-reduction commitment (Annex B Party) to implement an emission-reduction project in developing countries to earn saleable certified emission reduction (CER) credits.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_env_24",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "Poorly managed landfills are a major source of which highly potent greenhouse gas?",
+    "options": [
+      "Carbon Dioxide",
+      "Nitrous Oxide",
+      "Methane",
+      "Ozone"
+    ],
+    "answer": 2,
+    "explanation": "As organic waste in landfills decomposes anaerobically (without oxygen), it produces large amounts of Methane (CH4), which is a potent greenhouse gas.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_1",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "On which date is Human Rights Day celebrated globally?",
+    "options": [
+      "October 24",
+      "December 10",
+      "March 8",
+      "June 5"
+    ],
+    "answer": 1,
+    "explanation": "Human Rights Day is celebrated on December 10, the day the UN General Assembly adopted the Universal Declaration of Human Rights in 1948.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_2",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "How many articles are there in the Universal Declaration of Human Rights (UDHR)?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "The UDHR consists of a Preamble and exactly 30 Articles that outline fundamental human rights.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_3",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "Who appoints the Chairperson and members of the National Human Rights Commission (NHRC)?",
+    "options": [
+      "Chief Justice of India",
+      "Prime Minister",
+      "President of India",
+      "Parliament"
+    ],
+    "answer": 2,
+    "explanation": "They are appointed by the President of India on the recommendation of a 6-member committee headed by the Prime Minister.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_4",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "According to the Protection of Human Rights (Amendment) Act 2019, what is the term of office for the Chairperson of the NHRC?",
+    "options": [
+      "5 years or till the age of 70",
+      "3 years or till the age of 70",
+      "5 years or till the age of 65",
+      "6 years or till the age of 65"
+    ],
+    "answer": 1,
+    "explanation": "The 2019 amendment reduced the term from 5 years to 3 years, or until they reach 70 years of age, whichever is earlier.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_hr_5",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "question": "The 'Vishaka Guidelines' issued by the Supreme Court relate to which of the following?",
+    "options": [
+      "Domestic violence",
+      "Female foeticide",
+      "Sexual harassment at the workplace",
+      "Dowry deaths"
+    ],
+    "answer": 2,
+    "explanation": "The Vishaka Guidelines (1997) laid down the framework to prevent and redress sexual harassment of women at workplaces, leading to the POSH Act, 2013.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_6",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "question": "Under the Maternity Benefit (Amendment) Act, 2017, the duration of paid maternity leave for the first two children was increased to:",
+    "options": [
+      "12 weeks",
+      "16 weeks",
+      "20 weeks",
+      "26 weeks"
+    ],
+    "answer": 3,
+    "explanation": "The amendment increased the paid maternity leave from the previous 12 weeks to 26 weeks for the first two surviving children.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_7",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "question": "According to Section 304B of the IPC, a death is considered a 'Dowry Death' if it occurs within how many years of marriage?",
+    "options": [
+      "3 years",
+      "5 years",
+      "7 years",
+      "10 years"
+    ],
+    "answer": 2,
+    "explanation": "A death is classified as a dowry death if a woman dies of unnatural causes within 7 years of marriage and was subjected to cruelty by her husband/relatives for dowry.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_8",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "question": "Under the POCSO Act, 2012, a 'child' is defined as any person below the age of:",
+    "options": [
+      "14 years",
+      "16 years",
+      "18 years",
+      "21 years"
+    ],
+    "answer": 2,
+    "explanation": "The Protection of Children from Sexual Offences (POCSO) Act clearly defines a child as any person under the age of 18 years, making no distinction between genders.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_9",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "question": "The Juvenile Justice (Care and Protection of Children) Act, 2015 allows juveniles to be tried as adults for heinous crimes if they are in the age group of:",
+    "options": [
+      "12 to 14 years",
+      "14 to 16 years",
+      "16 to 18 years",
+      "18 to 21 years"
+    ],
+    "answer": 2,
+    "explanation": "The 2015 Act introduced a provision allowing juveniles aged 16 to 18 years to be tried as adults if they commit heinous offenses (punishable by 7+ years imprisonment).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_hr_10",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "question": "Which Article of the Indian Constitution prohibits the employment of children below 14 years in hazardous industries?",
+    "options": [
+      "Article 21A",
+      "Article 23",
+      "Article 24",
+      "Article 45"
+    ],
+    "answer": 2,
+    "explanation": "Article 24 explicitly states that no child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_11",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "Under the SC/ST (Prevention of Atrocities) Act, 1989, which of the following is true regarding Anticipatory Bail?",
+    "options": [
+      "It can be granted by a High Court",
+      "It can be granted by a Sessions Court",
+      "It is strictly not available for offenses under this Act",
+      "It is available only after 14 days of filing the FIR"
+    ],
+    "answer": 2,
+    "explanation": "Section 18 of the PoA Act expressly bars the application of Section 438 of the CrPC, meaning anticipatory bail is not available for persons accused under this Act.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_hr_12",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "Which Constitutional Amendment added Article 338A, establishing a separate National Commission for Scheduled Tribes?",
+    "options": [
+      "73rd Amendment",
+      "86th Amendment",
+      "89th Amendment",
+      "102nd Amendment"
+    ],
+    "answer": 2,
+    "explanation": "The 89th Constitutional Amendment Act of 2003 bifurcated the combined commission and created a separate National Commission for Scheduled Tribes under Article 338A.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_hr_13",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "The PESA Act (1996) extends the provisions of Panchayats to the Scheduled Areas. Which body is empowered by this Act to safeguard traditional customs?",
+    "options": [
+      "Zilla Parishad",
+      "Gram Sabha",
+      "State Legislature",
+      "Governor"
+    ],
+    "answer": 1,
+    "explanation": "The PESA Act grants extensive powers to the Gram Sabha (the assembly of all village voters) to manage natural resources and protect traditional customs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_14",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "How many types of disabilities are recognized under the Rights of Persons with Disabilities (RPwD) Act, 2016?",
+    "options": [
+      "7",
+      "14",
+      "21",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "The RPwD Act, 2016 expanded the list of recognized disabilities from 7 (in the 1995 Act) to 21, including conditions like Acid Attack victims and Autism.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_15",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "Under the RPwD Act 2016, what is the reservation quota for persons with benchmark disabilities in government jobs?",
+    "options": [
+      "2%",
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "answer": 2,
+    "explanation": "The Act increased the reservation in government establishments for persons with benchmark disabilities from 3% to 4%.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_hr_16",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "Under the Maintenance of Parents and Senior Citizens Act, 2007, what happens if a senior citizen transfers property to an heir on the condition of receiving care, and the heir refuses?",
+    "options": [
+      "The heir is fined Rs. 10,000",
+      "The senior citizen is sent to an old age home",
+      "The tribunal can declare the property transfer void",
+      "The property goes to the state government"
+    ],
+    "answer": 2,
+    "explanation": "The Act states that if a senior citizen gifts property with the condition that the heir provides basic amenities, and the heir fails to do so, the Maintenance Tribunal can revoke the transfer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_17",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "Which of the following is NOT part of the 'International Bill of Human Rights'?",
+    "options": [
+      "Universal Declaration of Human Rights (UDHR)",
+      "International Covenant on Civil and Political Rights (ICCPR)",
+      "International Covenant on Economic, Social and Cultural Rights (ICESCR)",
+      "Convention on the Rights of the Child (CRC)"
+    ],
+    "answer": 3,
+    "explanation": "The International Bill of Human Rights consists specifically of the UDHR, ICCPR, and ICESCR.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_hr_18",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "question": "The Protection of Women from Domestic Violence Act, 2005 provides which of the following remedies?",
+    "options": [
+      "Only criminal punishment for the abuser",
+      "Civil remedies like protection orders and residence orders",
+      "Divorce decrees",
+      "Child custody rights only"
+    ],
+    "answer": 1,
+    "explanation": "The PWDVA is primarily a civil law providing relief like protection orders, residence orders, and monetary relief to protect the woman from further violence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_1",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "What is the name of the landing site of Chandrayaan-3's Vikram lander on the Moon?",
+    "options": [
+      "Tiranga Point",
+      "Jawahar Point",
+      "Shiv Shakti Point",
+      "Bharat Point"
+    ],
+    "answer": 2,
+    "explanation": "Prime Minister Narendra Modi announced that the point where the Chandrayaan-3 lander touched down would be named 'Shiv Shakti Point'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_2",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "The Aditya-L1 spacecraft is placed in a halo orbit around the Lagrange point 1 (L1). How far is L1 from the Earth?",
+    "options": [
+      "3.84 lakh km",
+      "1.5 million km",
+      "150 million km",
+      "1000 km"
+    ],
+    "answer": 1,
+    "explanation": "The L1 point is located approximately 1.5 million kilometers away from Earth in the direction of the Sun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_3",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "Which of the following bodies was formally admitted as a permanent member of the G20 during the New Delhi summit in 2023?",
+    "options": [
+      "ASEAN",
+      "African Union",
+      "European Union",
+      "OPEC"
+    ],
+    "answer": 1,
+    "explanation": "The African Union (AU), representing 55 member states, was granted permanent membership in the G20 during the summit hosted by India.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_4",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "Which country officially became the 9th full member of the Shanghai Cooperation Organisation (SCO) during the 2023 virtual summit hosted by India?",
+    "options": [
+      "Belarus",
+      "Iran",
+      "Saudi Arabia",
+      "Turkey"
+    ],
+    "answer": 1,
+    "explanation": "Iran officially joined the SCO as a full member in 2023. Belarus is currently in the process of becoming a member.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_5",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "question": "What is the total length of the Mumbai Trans Harbour Link (Atal Setu)?",
+    "options": [
+      "15.5 km",
+      "18.2 km",
+      "21.8 km",
+      "25.0 km"
+    ],
+    "answer": 2,
+    "explanation": "The Atal Setu is India's longest sea bridge, measuring approximately 21.8 kilometers in total length.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_6",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "question": "The Samruddhi Mahamarg expressway connects Mumbai (Thane) to which major city in Maharashtra?",
+    "options": [
+      "Pune",
+      "Aurangabad",
+      "Nashik",
+      "Nagpur"
+    ],
+    "answer": 3,
+    "explanation": "The 701-km-long Samruddhi Mahamarg is designed to drastically reduce travel time between Mumbai and Nagpur.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_7",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "question": "The PM Vishwakarma Yojana aims to provide support primarily to:",
+    "options": [
+      "Software developers",
+      "Farmers",
+      "Traditional artisans and craftspeople",
+      "Street vendors"
+    ],
+    "answer": 2,
+    "explanation": "Launched in 2023, the PM Vishwakarma scheme provides training, toolkits, and collateral-free credit to artisans working in 18 traditional trades.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_8",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "question": "Under the PM Surya Ghar: Muft Bijli Yojana, households will be provided with up to how many units of free electricity every month?",
+    "options": [
+      "100 units",
+      "200 units",
+      "300 units",
+      "500 units"
+    ],
+    "answer": 2,
+    "explanation": "The scheme aims to light up 1 crore households by providing up to 300 units of free electricity per month via subsidized rooftop solar installations.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_9",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "question": "Ayushman Bharat PM-JAY provides a health cover of ₹5 lakhs per family per year. Which database was primarily used to identify the beneficiaries?",
+    "options": [
+      "Census 2011",
+      "SECC 2011",
+      "Aadhaar database",
+      "Income Tax returns"
+    ],
+    "answer": 1,
+    "explanation": "The beneficiaries for PM-JAY are identified based on the deprivation and occupational criteria from the Socio-Economic Caste Census (SECC) 2011.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_ca_10",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "question": "Who among the following was NOT awarded the Bharat Ratna in 2024?",
+    "options": [
+      "L.K. Advani",
+      "Dr. M.S. Swaminathan",
+      "P.V. Narasimha Rao",
+      "Atal Bihari Vajpayee"
+    ],
+    "answer": 3,
+    "explanation": "Atal Bihari Vajpayee was awarded the Bharat Ratna earlier (in 2015). The 2024 awardees included Advani, Swaminathan, Rao, Charan Singh, and Karpoori Thakur.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_11",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "question": "Narges Mohammadi, who was awarded the Nobel Peace Prize in 2023, is a human rights activist from which country?",
+    "options": [
+      "Afghanistan",
+      "Iran",
+      "Saudi Arabia",
+      "Syria"
+    ],
+    "answer": 1,
+    "explanation": "Narges Mohammadi was awarded the Nobel Peace Prize for her struggle against the oppression of women in Iran.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_12",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "question": "The Nobel Prize in Economics (2023) was awarded to Claudia Goldin for her research concerning:",
+    "options": [
+      "Behavioral economics",
+      "Global poverty alleviation",
+      "Women's labor market outcomes",
+      "Climate change economics"
+    ],
+    "answer": 2,
+    "explanation": "Claudia Goldin was awarded for having advanced our understanding of women's labor market outcomes over the centuries.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_ca_13",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "question": "How many medals did India win at the 19th Asian Games held in Hangzhou, China?",
+    "options": [
+      "70",
+      "107",
+      "112",
+      "121"
+    ],
+    "answer": 1,
+    "explanation": "India recorded its best-ever performance at the Asian Games by winning a total of 107 medals, crossing the 100-medal mark for the first time.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_14",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "question": "Which country won the ICC Men's Cricket World Cup 2023?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "South Africa"
+    ],
+    "answer": 1,
+    "explanation": "Australia defeated the host nation, India, in the final at Ahmedabad to secure their 6th World Cup title.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_ca_15",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "question": "At the 19th Asian Games, the Indian men's team won a gold medal in which format of Cricket?",
+    "options": [
+      "Test Cricket",
+      "One Day International (ODI)",
+      "T20 International",
+      "T10 Format"
+    ],
+    "answer": 2,
+    "explanation": "Cricket was played in the T20 format at the Asian Games. Both the Indian men's and women's teams won gold medals.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_16",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "What is the name of the humanoid robot developed by ISRO for the Gaganyaan mission?",
+    "options": [
+      "Pragyan",
+      "Vyommitra",
+      "Daksh",
+      "Rostam"
+    ],
+    "answer": 1,
+    "explanation": "Vyommitra is a female-looking spacefaring humanoid robot designed to fly on uncrewed test missions of the Gaganyaan spacecraft.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_17",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "question": "Which state government initiative provides an additional ₹6,000 annually to farmers, supplementing the PM-KISAN scheme?",
+    "options": [
+      "Namo Shetkari Mahasanman Nidhi Yojana",
+      "Maha Krishi Yojana",
+      "Shetkari Samruddhi Yojana",
+      "Lek Ladki Yojana"
+    ],
+    "answer": 0,
+    "explanation": "The Maharashtra government launched the Namo Shetkari Mahasanman Nidhi Yojana to provide an extra ₹6,000 per year to farmers on top of the PM-KISAN amount.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_ca_18",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "question": "Who was awarded the Maharashtra Bhushan for the year 2023?",
+    "options": [
+      "Lata Mangeshkar",
+      "Sachin Tendulkar",
+      "Ashok Saraf",
+      "Nana Patekar"
+    ],
+    "answer": 2,
+    "explanation": "Veteran Marathi and Hindi film actor Ashok Saraf was conferred with the Maharashtra Bhushan award for the year 2023.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_agri_1",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "question": "Which of the following sets of crops are exclusively grown during the Kharif season?",
+    "options": [
+      "Wheat, Gram, Mustard",
+      "Rice, Maize, Cotton",
+      "Watermelon, Cucumber",
+      "Barley, Peas, Linseed"
+    ],
+    "answer": 1,
+    "explanation": "Rice, maize, and cotton are sown with the onset of the monsoon (June-July) and harvested in September-October, making them Kharif crops.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_agri_2",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "question": "Rabi crops in North India heavily depend on winter rainfall caused by which phenomenon?",
+    "options": [
+      "Southwest Monsoon",
+      "Northeast Monsoon",
+      "Western Disturbances",
+      "Pre-monsoon showers (Mango showers)"
+    ],
+    "answer": 2,
+    "explanation": "Western Disturbances originating in the Mediterranean Sea bring winter rainfall to North-Western India, which is highly beneficial for the Rabi crops like wheat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_3",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "question": "Maharashtra is the leading producer of which of the following pulse crops in India?",
+    "options": [
+      "Gram (Chana)",
+      "Tur (Arhar/Pigeon Pea)",
+      "Masoor (Lentil)",
+      "Urad (Black Gram)"
+    ],
+    "answer": 1,
+    "explanation": "Maharashtra is consistently the largest producer of Tur (Arhar/Pigeon Pea) in India, particularly grown in the Marathwada and Vidarbha regions.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_4",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "question": "The 'Regur' soil of Maharashtra is most suitable for the cultivation of which crop?",
+    "options": [
+      "Tea",
+      "Cotton",
+      "Rubber",
+      "Cashewnut"
+    ],
+    "answer": 1,
+    "explanation": "Regur soil, also known as Black Cotton Soil, is highly retentive of moisture and is ideal for growing cotton. Tea, rubber, and cashews prefer laterite soil.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_agri_5",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "question": "Laterite soil in Maharashtra is primarily found in which of the following regions?",
+    "options": [
+      "Marathwada",
+      "Khandesh",
+      "South Konkan (Ratnagiri, Sindhudurg)",
+      "Vidarbha (Nagpur, Wardha)"
+    ],
+    "answer": 2,
+    "explanation": "Laterite soil (Jambhi Mruda) forms under high rainfall conditions with alternating wet and dry periods, making the South Konkan region its primary location in the state.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_6",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "question": "What gives the Black Soil of the Deccan Plateau its characteristic dark color?",
+    "options": [
+      "High humus content",
+      "Presence of Titaniferous Magnetite",
+      "Red iron oxides",
+      "Abundance of Nitrogen"
+    ],
+    "answer": 1,
+    "explanation": "The black color of the Regur soil is due to the presence of titaniferous magnetite compounds derived from the basaltic lava rocks. It is actually poor in humus and nitrogen.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_agri_7",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "question": "Which of the following is the largest source of irrigation in India?",
+    "options": [
+      "Canals",
+      "Tanks",
+      "Tubewells and Wells",
+      "Rivers"
+    ],
+    "answer": 2,
+    "explanation": "Tubewells and wells account for over 60% of the total irrigated area in India, making groundwater the dominant source of irrigation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_agri_8",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "question": "The term 'Fertigation' in modern agriculture refers to:",
+    "options": [
+      "Mixing organic manure with soil before sowing",
+      "Application of fertilizers along with irrigation water (mostly drip irrigation)",
+      "Spraying pesticides using drones",
+      "Using genetically modified seeds"
+    ],
+    "answer": 1,
+    "explanation": "Fertigation is the injection of fertilizers, soil amendments, and other water-soluble products into an irrigation system, maximizing efficiency.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_9",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "question": "Tank irrigation is most prevalent in which geographical region of India?",
+    "options": [
+      "Northern Plains",
+      "Peninsular Plateau",
+      "Himalayan Region",
+      "Thar Desert"
+    ],
+    "answer": 1,
+    "explanation": "The hard rock terrain of the Peninsular plateau makes digging wells and canals difficult. Therefore, natural depressions are used as tanks to store rainwater for irrigation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_10",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "question": "Which body recommends the Minimum Support Price (MSP) for agricultural commodities in India?",
+    "options": [
+      "NITI Aayog",
+      "Ministry of Finance",
+      "Commission for Agricultural Costs and Prices (CACP)",
+      "Reserve Bank of India"
+    ],
+    "answer": 2,
+    "explanation": "The CACP, an attached office of the Ministry of Agriculture and Farmers Welfare, recommends the MSPs. The final approval is given by the CCEA.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_agri_11",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "question": "The pricing of Sugarcane in India is governed by which mechanism?",
+    "options": [
+      "Minimum Support Price (MSP)",
+      "Maximum Retail Price (MRP)",
+      "Fair and Remunerative Price (FRP)",
+      "Procurement Price"
+    ],
+    "answer": 2,
+    "explanation": "For sugarcane, the government announces the Fair and Remunerative Price (FRP), which sugar mills are legally bound to pay to the farmers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_12",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "question": "In the context of MSP calculation, what does the 'A2+FL' formula represent?",
+    "options": [
+      "Only the cost of seeds and fertilizers",
+      "Actual paid-out costs plus imputed value of family labor",
+      "Comprehensive cost including land rent",
+      "Cost of machinery plus fuel"
+    ],
+    "answer": 1,
+    "explanation": "A2+FL covers the actual paid-out costs (A2) incurred by a farmer (seeds, fertilizers, hired labor, fuel) plus the imputed value of unpaid family labor (FL).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_agri_13",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "question": "In which year was the National Bank for Agriculture and Rural Development (NABARD) established?",
+    "options": [
+      "1969",
+      "1982",
+      "1991",
+      "1995"
+    ],
+    "answer": 1,
+    "explanation": "NABARD was established on July 12, 1982, to act as the apex development bank for agriculture and rural development.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_agri_14",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "question": "The first cooperative sugar factory in Asia was established in 1950 at Pravaranagar (Maharashtra) by:",
+    "options": [
+      "Yashwantrao Chavan",
+      "Vasantdada Patil",
+      "Dr. Vithalrao Vikhe Patil",
+      "Sharad Pawar"
+    ],
+    "answer": 2,
+    "explanation": "Dr. Vithalrao Vikhe Patil and Dhananjayrao Gadgil pioneered the cooperative movement in Maharashtra by setting up the first cooperative sugar factory at Loni (Pravaranagar).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_agri_15",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "question": "NABARD manages the RIDF, which provides low-cost fund support to State Governments. What does RIDF stand for?",
+    "options": [
+      "Rural Investment and Development Fund",
+      "Rural Infrastructure Development Fund",
+      "Regional Industrial Development Finance",
+      "Rural Income and Dividend Fund"
+    ],
+    "answer": 1,
+    "explanation": "RIDF stands for Rural Infrastructure Development Fund. It was instituted in NABARD in 1995-96 to assist state governments in completing ongoing rural infrastructure projects.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_law_1",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "question": "Under the Maharashtra Land Revenue Code, 1966, who is the principal revenue officer in charge of a District?",
+    "options": [
+      "Divisional Commissioner",
+      "Collector",
+      "Sub-Divisional Officer",
+      "Tahsildar"
+    ],
+    "answer": 1,
+    "explanation": "The Collector is appointed by the State Government as the principal revenue officer in a district.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_law_2",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "question": "According to the MLRC, 1966, prior permission to convert agricultural land to non-agricultural (N.A.) use must be obtained from which authority?",
+    "options": [
+      "Talathi",
+      "Tahsildar",
+      "Collector",
+      "Gram Panchayat"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 44 of the MLRC, permission from the Collector is mandatory to change the use of land from agricultural to non-agricultural.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_3",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "question": "Who among the following revenue officers is responsible for maintaining the Record of Rights (Village Form 7/12) at the village level?",
+    "options": [
+      "Circle Officer",
+      "Tahsildar",
+      "Talathi",
+      "Sarpanch"
+    ],
+    "answer": 2,
+    "explanation": "The Talathi is the village-level revenue official responsible for updating and maintaining crucial land records like the 7/12 extract.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_law_4",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "question": "Under the Right to Information Act, 2005, what is the time limit for providing information concerning the life and liberty of a person?",
+    "options": [
+      "24 hours",
+      "48 hours",
+      "7 days",
+      "30 days"
+    ],
+    "answer": 1,
+    "explanation": "Section 7 of the RTI Act specifies that if the requested information concerns the life and liberty of a person, it must be provided within 48 hours.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_5",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "question": "Which section of the RTI Act, 2005 mandates the 'suo motu' (proactive) disclosure of information by public authorities?",
+    "options": [
+      "Section 3",
+      "Section 4",
+      "Section 6",
+      "Section 8"
+    ],
+    "answer": 1,
+    "explanation": "Section 4 of the RTI Act requires all public authorities to proactively publish certain categories of information to reduce the need for citizens to file RTI applications.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_law_6",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "question": "Who appoints the State Chief Information Commissioner in Maharashtra?",
+    "options": [
+      "The President of India",
+      "The Chief Minister",
+      "The Governor",
+      "The Chief Justice of Bombay High Court"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 15, the Governor appoints the State Chief Information Commissioner on the recommendation of a committee headed by the Chief Minister.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_7",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "question": "According to the Prevention of Corruption Act (1988), which of the following is considered a 'Public Servant'?",
+    "options": [
+      "A bank teller in a private bank",
+      "An MLA",
+      "A private company CEO",
+      "A shopkeeper"
+    ],
+    "answer": 1,
+    "explanation": "The definition of a public servant under the PCA is very broad, and the Supreme Court has ruled that MPs and MLAs fall under this definition.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_8",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "question": "What major change was introduced by the 2018 amendment to the Prevention of Corruption Act regarding investigations?",
+    "options": [
+      "The ACB was abolished",
+      "Bribe givers were exempted from punishment",
+      "Prior sanction is required to investigate decisions taken by public servants in their official capacity",
+      "Trials can take up to 10 years"
+    ],
+    "answer": 2,
+    "explanation": "The 2018 amendment introduced Section 17A, which requires investigating agencies to obtain prior approval before initiating an inquiry against a public servant for decisions taken in the discharge of official duties.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_law_9",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "question": "Under the 2018 amendment to the PCA, is the act of giving a bribe considered an offense?",
+    "options": [
+      "No, only taking a bribe is an offense",
+      "Yes, it is a specific offense punishable by up to 7 years",
+      "Yes, but only if the bribe exceeds Rs. 1,00,000",
+      "No, unless the bribe giver is also a public servant"
+    ],
+    "answer": 1,
+    "explanation": "Section 8 makes bribe-giving a specific offense punishable by imprisonment up to 7 years, unless the person was forced and reports it within 7 days.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_10",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "question": "In the District Police System of Maharashtra, the Superintendent of Police (SP) works under the general control and direction of whom?",
+    "options": [
+      "The Inspector General of Police",
+      "The District Magistrate (Collector)",
+      "The Commissioner of Police",
+      "The Home Minister directly"
+    ],
+    "answer": 1,
+    "explanation": "In rural districts, the SP heads the police force but works under the general control and direction of the District Magistrate to maintain law and order.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_11",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "question": "Sections 55 and 56 of the Maharashtra Police Act deal with which of the following police powers?",
+    "options": [
+      "Issuing gun licenses",
+      "Traffic management",
+      "Externment (Tadipaar) of gangs and individuals",
+      "Cyber crime investigation"
+    ],
+    "answer": 2,
+    "explanation": "These sections empower the police to remove (extern) gangs or persons about to commit offenses from a specific area to prevent harm or alarm.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_law_12",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "question": "Who holds the executive magisterial powers (like issuing prohibitory orders) in areas under the Police Commissionerate System (e.g., Mumbai)?",
+    "options": [
+      "The District Magistrate",
+      "The Commissioner of Police",
+      "The Mayor",
+      "The Tahsildar"
+    ],
+    "answer": 1,
+    "explanation": "In Police Commissionerates, the Commissioner of Police (CP) is vested with the powers of an Executive Magistrate for that jurisdiction, unlike in rural districts where the DM holds these powers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mcq_law_13",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "question": "What is the primary objective of the Maharashtra Right to Public Services Act, 2015?",
+    "options": [
+      "To increase taxes on public services",
+      "To privatize government departments",
+      "To ensure time-bound, transparent delivery of public services to citizens",
+      "To protect public servants from lawsuits"
+    ],
+    "answer": 2,
+    "explanation": "The Act guarantees citizens the right to receive notified public services (like certificates) within a stipulated time limit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mcq_law_14",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "question": "Under the Right to Public Services Act, what is the maximum penalty that can be imposed on a Designated Officer for unjustified delay in providing a service?",
+    "options": [
+      "Rs. 1,000",
+      "Rs. 5,000",
+      "Rs. 10,000",
+      "Rs. 25,000"
+    ],
+    "answer": 1,
+    "explanation": "The First Appellate Authority can impose a penalty ranging from Rs. 500 to a maximum of Rs. 5,000 on the defaulting officer, which is deducted from their salary.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mcq_law_15",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "question": "What is the name of the web portal and mobile application launched by the Maharashtra government to implement the Right to Public Services Act?",
+    "options": [
+      "Maha e-Seva",
+      "Aaple Sarkar",
+      "Digital Maharashtra",
+      "Sewa Kendra"
+    ],
+    "answer": 1,
+    "explanation": "The 'Aaple Sarkar' portal acts as a single window for citizens to apply for notified public services, track their status, and file appeals under the RTS Act.",
+    "difficulty": "easy"
+  }
+]

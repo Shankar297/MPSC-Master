@@ -1,0 +1,135 @@
+[
+  {
+    "id": "sub_modern_history",
+    "name": "Modern Indian History",
+    "description": "History of Modern India with special reference to Maharashtra — freedom struggle, social reform, and key movements.",
+    "icon": "landmark",
+    "totalTopics": 5,
+    "totalLessons": 15,
+    "color": "amber",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_geo_mh",
+    "name": "Geography of Maharashtra",
+    "description": "Comprehensive coverage of Physical, Social, and Economic Geography of Maharashtra.",
+    "icon": "globe",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "green",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_polity_gov",
+    "name": "Indian Polity and Governance",
+    "description": "Comprehensive study of the Indian Constitution, political system, and Panchayat Raj.",
+    "icon": "landmark",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "purple",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_eco_planning",
+    "name": "Indian Economy and Planning",
+    "description": "Comprehensive study of economic planning, poverty, RBI, and public finance in India.",
+    "icon": "trending",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "amber",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_sci_general",
+    "name": "General Science",
+    "description": "Fundamental concepts of Physics, Chemistry, and Biology essential for the MPSC exam.",
+    "icon": "microscope",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "blue",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C"
+    ]
+  },
+  {
+    "id": "sub_env_ecology",
+    "name": "Environment and Ecology",
+    "description": "Study of biodiversity, climate change, pollution, and conservation efforts in India and Maharashtra.",
+    "icon": "globe",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "green",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_human_rights",
+    "name": "Human Rights and Responsibilities",
+    "description": "Study of international human rights declarations, and the rights of women, children, and marginalized communities.",
+    "icon": "book",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "blue",
+    "targetExams": [
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_current_affairs",
+    "name": "Current Affairs",
+    "description": "Comprehensive coverage of State, National, and International events, awards, sports, and schemes.",
+    "icon": "globe",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "amber",
+    "targetExams": [
+      "Rajyaseva Prelims",
+      "Combine Group B & C",
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_agri_rural",
+    "name": "Agriculture & Rural Development",
+    "description": "Study of cropping patterns, soil science, irrigation, agricultural economics, and rural cooperatives.",
+    "icon": "trending",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "green",
+    "targetExams": [
+      "Rajyaseva Mains"
+    ]
+  },
+  {
+    "id": "sub_law_acts",
+    "name": "State Specific Laws and Acts",
+    "description": "Crucial legislation for MPSC Mains including MLRC, RTI, Anti-Corruption, and Public Services Acts.",
+    "icon": "landmark",
+    "totalTopics": 5,
+    "totalLessons": 10,
+    "color": "purple",
+    "targetExams": [
+      "Rajyaseva Mains",
+      "Combine Group B (Mains)"
+    ]
+  }
+]

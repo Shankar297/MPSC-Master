@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "pyq_mhi_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Who founded the 'Satyashodhak Samaj' in Maharashtra?",
+    "options": [
+      "Mahatma Jyotirao Phule",
+      "Dr. B.R. Ambedkar",
+      "Gopal Ganesh Agarkar",
+      "Maharshi Karve"
+    ],
+    "answer": 0,
+    "explanation": "Mahatma Jyotirao Phule founded the Satyashodhak Samaj (Truth Seekers' Society) on September 24, 1873 in Pune to liberate the Shudras and Ati-Shudras from Brahminical domination and superstition."
+  },
+  {
+    "id": "pyq_mhi_2",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Which article of the Indian Constitution abolishes untouchability?",
+    "options": [
+      "Article 14",
+      "Article 15",
+      "Article 16",
+      "Article 17"
+    ],
+    "answer": 3,
+    "explanation": "Article 17 of the Indian Constitution explicitly abolishes the practice of untouchability in any form. Enforcement of any disability arising out of untouchability is made an offence punishable under law. Dr. Ambedkar was instrumental in including this provision."
+  },
+  {
+    "id": "pyq_mhi_3",
+    "year": 2018,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "Gandhi started the Dandi March from which place?",
+    "options": [
+      "Dandi",
+      "Wardha",
+      "Sabarmati Ashram",
+      "Porbandar"
+    ],
+    "answer": 2,
+    "explanation": "Gandhi began the famous Salt March (Dandi March) from Sabarmati Ashram, Ahmedabad on March 12, 1930. He walked with 78 volunteers for 24 days covering 241 miles, reaching Dandi on April 5, 1930, where he made salt on April 6, 1930."
+  },
+  {
+    "id": "pyq_mhi_4",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Bal Gangadhar Tilak is credited with starting which two public festivals to create national awareness?",
+    "options": [
+      "Diwali and Holi festivals",
+      "Ganeshotsav and Shivaji Jayanti",
+      "Navratri and Dussehra festivals",
+      "Ram Navami and Janmashtami"
+    ],
+    "answer": 1,
+    "explanation": "Tilak started the public celebration of Ganeshotsav in 1893 and Shivaji Jayanti in 1896 as mass political mobilisation tools. These festivals brought together people from all castes and gave a platform for nationalist speeches and political awareness under the cover of religious/cultural celebrations."
+  },
+  {
+    "id": "pyq_mhi_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "Which of the following statements about the Doctrine of Lapse is correct?",
+    "options": [
+      "It was introduced by Lord Wellesley",
+      "Awadh was annexed under this doctrine",
+      "Satara was the first state annexed under this doctrine",
+      "It recognised adopted sons for succession"
+    ],
+    "answer": 2,
+    "explanation": "The Doctrine of Lapse was introduced by Lord Dalhousie (not Wellesley). Satara (1848) was the first state annexed under it. Awadh was annexed on grounds of misgovernance — NOT under the Doctrine of Lapse. The doctrine specifically did NOT recognise adopted sons for succession to the throne."
+  },
+  {
+    "id": "pyq_mhi_6",
+    "year": 2020,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "The Battle of Buxar (1764) was more significant than the Battle of Plassey (1757) because:",
+    "options": [
+      "It was a larger battle",
+      "It gave the British the Diwani rights over Bengal, Bihar and Orissa",
+      "It led to the annexation of Awadh",
+      "Siraj-ud-Daulah was defeated in it"
+    ],
+    "answer": 1,
+    "explanation": "Buxar was more politically significant because it resulted in the Treaty of Allahabad (1765), giving the EIC the Diwani (revenue collection) rights over Bengal, Bihar, and Orissa. Plassey was more of a coup (Mir Jafar betrayed Siraj), while Buxar was a real military test against a combined Indian force."
+  },
+  {
+    "id": "pyq_mhi_7",
+    "year": 2019,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Chauri Chaura incident of 1922, which led Gandhi to withdraw the Non-Cooperation Movement, took place in which state?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Bengal",
+      "Punjab"
+    ],
+    "answer": 1,
+    "explanation": "The Chauri Chaura incident (February 5, 1922) took place at Chauri Chaura village in Gorakhpur district of United Provinces (now Uttar Pradesh). A mob of protesters attacked and burned a police station, killing 22 policemen. Gandhi was deeply disturbed and unilaterally suspended the Non-Cooperation Movement."
+  },
+  {
+    "id": "pyq_mhi_8",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "The Mahad Satyagraha (1927) was organised by Dr. Ambedkar primarily for:",
+    "options": [
+      "Right of Dalits to enter the Kalaram Temple",
+      "Right of Dalits to use the Chavadar Tank public water tank",
+      "Abolition of the Devadasi system",
+      "Right of Dalits to receive education"
+    ],
+    "answer": 1,
+    "explanation": "The Mahad Satyagraha on March 20, 1927, at Mahad, Raigad district, was organised to assert Dalits' right to use the Chavadar (Chowdar) Tank — a public water tank. Ambedkar also burned the Manusmriti at the same conference in December 1927."
+  },
+  {
+    "id": "pyq_mhi_9",
+    "year": 2023,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Who is known as the 'Father of Armed Revolution in Maharashtra'?",
+    "options": [
+      "Bal Gangadhar Tilak",
+      "V.D. Savarkar",
+      "Vasudeo Balwant Phadke",
+      "Chaphekar Brothers"
+    ],
+    "answer": 2,
+    "explanation": "Vasudeo Balwant Phadke (1845-1883) organised the first armed uprising against British rule in Maharashtra in 1879, mobilising the Ramoshi community. He is called the 'Father of Armed Revolution in Maharashtra'. He was captured and exiled to Aden (Yemen) where he died."
+  },
+  {
+    "id": "pyq_mhi_10",
+    "year": 2021,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Indian National Congress was founded in which city and year?",
+    "options": [
+      "Calcutta, 1885",
+      "Bombay, 1885",
+      "Madras, 1885",
+      "Lahore, 1886"
+    ],
+    "answer": 1,
+    "explanation": "The Indian National Congress was founded in Bombay on December 28, 1885 at Gokuldas Tejpal Sanskrit College. A.O. Hume was the founder, and W.C. Banerjee was its first president. 72 delegates attended the first session."
+  },
+  {
+    "id": "pyq_mhi_11",
+    "year": 2017,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "Tilak's famous declaration 'Swaraj is my birthright and I shall have it' is most closely associated with which movement/event?",
+    "options": [
+      "The Swadeshi Movement (1905)",
+      "The Home Rule League (1916)",
+      "The Quit India Movement (1942)",
+      "The Non-Cooperation Movement (1920)"
+    ],
+    "answer": 1,
+    "explanation": "Though Tilak made this declaration at various times, it is most prominently associated with the period of the Home Rule League (1916). He died on August 1, 1920, before the Non-Cooperation Movement. The slogan became the rallying cry of the Home Rule agitation."
+  },
+  {
+    "id": "pyq_mhi_12",
+    "year": 2022,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The Third Anglo-Maratha War ended with the surrender of which Peshwa?",
+    "options": [
+      "Peshwa Madhavrao II",
+      "Peshwa Narayan Rao",
+      "Peshwa Baji Rao I",
+      "Peshwa Baji Rao II"
+    ],
+    "answer": 3,
+    "explanation": "The Third Anglo-Maratha War (1817-1818) ended with the surrender of Peshwa Baji Rao II on June 2, 1818. He was exiled to Bithur (near Kanpur) with a pension of Rs. 8 lakhs per year. The Peshwaship was abolished, and Maharashtra came under the Bombay Presidency of British India."
+  },
+  {
+    "id": "pyq_mhi_13",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Which of the following is correctly matched — Social Reformer and their Organisation?",
+    "options": [
+      "Jyotirao Phule — Servants of India Society",
+      "Gopal Krishna Gokhale — Satyashodhak Samaj",
+      "Dr. B.R. Ambedkar — Bahishkrit Hitakarini Sabha",
+      "Gopal Ganesh Agarkar — Prarthana Samaj"
+    ],
+    "answer": 2,
+    "explanation": "Dr. B.R. Ambedkar founded the Bahishkrit Hitakarini Sabha in 1924 to promote education and socio-economic improvement of Dalits. Jyotirao Phule founded Satyashodhak Samaj. Gokhale founded Servants of India Society. Agarkar was associated with Deccan Education Society."
+  },
+  {
+    "id": "pyq_mhi_14",
+    "year": 2019,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "question": "The Government of India Act, 1858 was passed as a direct consequence of which event?",
+    "options": [
+      "Partition of Bengal (1905)",
+      "Revolt of 1857",
+      "Simon Commission Report",
+      "Morley-Minto Reforms"
+    ],
+    "answer": 1,
+    "explanation": "The Government of India Act 1858 was passed as a direct consequence of the Revolt of 1857. It transferred control of India from the East India Company to the British Crown. The position of Governor-General was enhanced to that of Viceroy. Lord Canning became India's first Viceroy."
+  },
+  {
+    "id": "pyq_mhi_15",
+    "year": 2023,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "On which date did Dr. B.R. Ambedkar convert to Buddhism along with his followers at Nagpur?",
+    "options": [
+      "November 14, 1956",
+      "October 14, 1956",
+      "January 26, 1950",
+      "April 14, 1956"
+    ],
+    "answer": 1,
+    "explanation": "Dr. B.R. Ambedkar converted to Buddhism on October 14, 1956 (the auspicious day of Vijayadashami/Dussehra) at Nagpur. He converted along with approximately 6 lakh of his followers. This day is observed as 'Dhamma Chakra Pravartan Din' by the Buddhist community in India."
+  },
+  {
+    "id": "pyq_mhi_16",
+    "year": 2016,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "question": "The Quit India Movement was launched on 8 August 1942. Which of the following statements is INCORRECT about it?",
+    "options": [
+      "Gandhi gave the slogan 'Do or Die'",
+      "It was launched at Gowalia Tank, Bombay",
+      "Gandhi and other Congress leaders were arrested on 8 August itself",
+      "Aruna Asaf Ali hoisted the Congress flag at Gowalia Tank"
+    ],
+    "answer": 2,
+    "explanation": "Gandhi and other Congress leaders were arrested NOT on August 8, but on the morning of August 9, 1942. The movement was launched on the evening of August 8. The arrest of all major leaders on August 9 led to the movement going underground under Jayaprakash Narayan, Ram Manohar Lohia, and others."
+  },
+  {
+    "id": "pyq_mhi_17",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "question": "The 'Subsidiary Alliance' policy was first accepted by which Indian state?",
+    "options": [
+      "Mysore",
+      "Hyderabad",
+      "Awadh",
+      "Peshwa"
+    ],
+    "answer": 1,
+    "explanation": "Hyderabad was the first state to accept Lord Wellesley's Subsidiary Alliance in 1798. Mysore accepted it in 1799 (after Tipu Sultan's defeat), followed by Tanjore, Awadh, and Peshwa (under Treaty of Bassein, 1802)."
+  },
+  {
+    "id": "pyq_mhi_18",
+    "year": 2018,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Who wrote 'Annihilation of Caste' (1936)?",
+    "options": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Dr. B.R. Ambedkar",
+      "Jyotirao Phule"
+    ],
+    "answer": 2,
+    "explanation": "'Annihilation of Caste' (1936) was a radical text written by Dr. B.R. Ambedkar. It was originally a speech prepared for the Jat-Pat-Todak Mandal conference in Lahore, but the conference was cancelled because the organisers found the content too controversial. Ambedkar published it himself."
+  },
+  {
+    "id": "pyq_mhi_19",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "question": "The Abhinav Bharat Society was founded by V.D. Savarkar in which year and city?",
+    "options": [
+      "1904, Nashik",
+      "1905, Pune",
+      "1907, London",
+      "1909, Bombay"
+    ],
+    "answer": 0,
+    "explanation": "V.D. Savarkar founded the Abhinav Bharat Society (Young India Society) in 1904 in Nashik. It was a secret revolutionary organisation inspired by Italian revolutionary Giuseppe Mazzini's 'Young Italy' movement. Members took oaths of dedication to Indian independence."
+  },
+  {
+    "id": "pyq_mhi_20",
+    "year": 2023,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "question": "Savitribai Phule is celebrated in Maharashtra as India's first female teacher. When is 'Balika Din' (Girls' Day) celebrated in her honour?",
+    "options": [
+      "January 3",
+      "April 14",
+      "November 28",
+      "March 8"
+    ],
+    "answer": 0,
+    "explanation": "January 3 is celebrated as Balika Din (Girls' Day) in Maharashtra in honour of Savitribai Phule, who is celebrated as India's first female teacher. She began teaching girls at Bhide Wada, Pune in January 1848 along with her husband Jyotirao Phule."
+  },
+  {
+    "id": "pyq_geo_mh_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "question": "The river Wardha and Wainganga meet at which place to form the Pranhita river?",
+    "options": [
+      "Sironcha",
+      "Chaprala",
+      "Paithan",
+      "Nanded"
+    ],
+    "answer": 1,
+    "explanation": "The rivers Wardha and Wainganga meet near Chaprala in Gadchiroli district to form the Pranhita river, which then flows into the Godavari near Sironcha."
+  },
+  {
+    "id": "pyq_geo_mh_2",
+    "year": 2021,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "question": "Which soil is predominantly found in the Ratnagiri and Sindhudurg districts of Maharashtra?",
+    "options": [
+      "Black Cotton Soil",
+      "Laterite Soil",
+      "Alluvial Soil",
+      "Red Soil"
+    ],
+    "answer": 1,
+    "explanation": "Laterite soil (Jambhi soil), which is rich in iron and aluminum but poor in fertility, is predominantly found in the high-rainfall regions of South Konkan (Ratnagiri and Sindhudurg)."
+  },
+  {
+    "id": "pyq_geo_mh_3",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "question": "Arrange the following mountain passes (Ghats) from North to South: 1. Kumbharli 2. Thal 3. Amboli 4. Bhor",
+    "options": [
+      "2, 4, 1, 3",
+      "2, 1, 4, 3",
+      "4, 2, 1, 3",
+      "1, 2, 4, 3"
+    ],
+    "answer": 0,
+    "explanation": "The correct North to South order is: Thal Ghat (Mumbai-Nashik), Bhor Ghat (Mumbai-Pune), Kumbharli Ghat (Karad-Chiplun), and Amboli Ghat (Sawantwadi-Belgaum)."
+  },
+  {
+    "id": "pyq_geo_mh_4",
+    "year": 2022,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "question": "According to the 2011 Census, which district has the lowest population density in Maharashtra?",
+    "options": [
+      "Sindhudurg",
+      "Gadchiroli",
+      "Osmanabad",
+      "Washim"
+    ],
+    "answer": 1,
+    "explanation": "Gadchiroli has the lowest population density in Maharashtra (74 persons per sq km in 2011) due to its extensive forest cover and tribal population."
+  },
+  {
+    "id": "pyq_geo_mh_5",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "question": "Where is India's first commercial nuclear power station located in Maharashtra?",
+    "options": [
+      "Jaitapur",
+      "Tarapur",
+      "Trombay",
+      "Kakrapar"
+    ],
+    "answer": 1,
+    "explanation": "Tarapur Atomic Power Station (TAPS), located in Palghar district, was India's first commercial nuclear power station, built with American assistance and commissioned in 1969."
+  },
+  {
+    "id": "pyq_polity_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "question": "Which one of the following words was not included in the Preamble of the Indian Constitution in 1950?",
+    "options": [
+      "Sovereign",
+      "Democratic",
+      "Republic",
+      "Integrity"
+    ],
+    "answer": 3,
+    "explanation": "The word 'Integrity', along with 'Socialist' and 'Secular', was added to the Preamble much later by the 42nd Amendment Act in 1976. It was not in the original 1950 Constitution."
+  },
+  {
+    "id": "pyq_polity_2",
+    "year": 2021,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "question": "The concept of 'Equality before Law' in Article 14 is borrowed from which country?",
+    "options": [
+      "USA",
+      "Britain",
+      "USSR",
+      "France"
+    ],
+    "answer": 1,
+    "explanation": "'Equality before Law' is a negative concept borrowed from the British legal system (A.V. Dicey's Rule of Law). 'Equal Protection of Laws', however, is a positive concept borrowed from the US Constitution."
+  },
+  {
+    "id": "pyq_polity_3",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "question": "According to the Constitution, the maximum gap between two sessions of Parliament cannot exceed:",
+    "options": [
+      "3 months",
+      "6 months",
+      "9 months",
+      "1 year"
+    ],
+    "answer": 1,
+    "explanation": "Article 85 states that the President shall summon each House of Parliament to meet, but six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session."
+  },
+  {
+    "id": "pyq_polity_4",
+    "year": 2022,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "question": "In Maharashtra, how many seats are reserved for women in local self-government institutions (Panchayats and Municipalities)?",
+    "options": [
+      "33%",
+      "40%",
+      "50%",
+      "30%"
+    ],
+    "answer": 2,
+    "explanation": "Though the 73rd and 74th Constitutional Amendments mandate a minimum of 33% reservation for women, the Maharashtra government enacted legislation to increase this reservation to 50% in all local self-government bodies."
+  },
+  {
+    "id": "pyq_polity_5",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "question": "Which Article gives the Governor the power to reserve a bill for the consideration of the President?",
+    "options": [
+      "Article 161",
+      "Article 200",
+      "Article 213",
+      "Article 163"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 200, when a bill is presented to the Governor after it has been passed by the state legislature, he may give his assent, withhold assent, return the bill, or reserve the bill for the consideration of the President."
+  },
+  {
+    "id": "pyq_eco_1",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "question": "The Mahalanobis model was adopted in which Five Year Plan?",
+    "options": [
+      "First Five Year Plan",
+      "Second Five Year Plan",
+      "Third Five Year Plan",
+      "Fourth Five Year Plan"
+    ],
+    "answer": 1,
+    "explanation": "The Second Five Year Plan (1956-61) was based on the Mahalanobis model, which focused on rapid industrialization and the development of heavy and basic industries."
+  },
+  {
+    "id": "pyq_eco_2",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "Which type of unemployment is most common in the agricultural sector of India?",
+    "options": [
+      "Structural Unemployment",
+      "Frictional Unemployment",
+      "Disguised Unemployment",
+      "Cyclical Unemployment"
+    ],
+    "answer": 2,
+    "explanation": "Disguised unemployment is most rampant in Indian agriculture. It occurs when more people are engaged in a task than are actually needed, meaning their marginal productivity is zero."
+  },
+  {
+    "id": "pyq_eco_3",
+    "year": 2021,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "question": "When the Reserve Bank of India (RBI) increases the Cash Reserve Ratio (CRR), it will:",
+    "options": [
+      "Increase the money supply in the economy",
+      "Decrease the money supply in the economy",
+      "Have no effect on the money supply",
+      "Increase the inflation rate"
+    ],
+    "answer": 1,
+    "explanation": "Increasing the CRR mandates banks to keep a larger percentage of their deposits as cash with the RBI. This reduces the funds available for them to lend, thus decreasing the money supply in the economy and helping control inflation."
+  },
+  {
+    "id": "pyq_eco_4",
+    "year": 2019,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "question": "Which of the following bodies recommends the distribution of taxes between the Union and the State governments?",
+    "options": [
+      "NITI Aayog",
+      "Finance Commission",
+      "National Development Council",
+      "Inter-State Council"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 280 of the Constitution, the Finance Commission is constituted by the President every five years primarily to recommend the distribution of the net proceeds of central taxes between the Union and the States."
+  },
+  {
+    "id": "pyq_eco_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "question": "Which committee recommended shifting the poverty estimation from a purely calorie-based approach to a broad-based consumption expenditure approach?",
+    "options": [
+      "Lakdawala Committee",
+      "Tendulkar Committee",
+      "Rangarajan Committee",
+      "Alagh Committee"
+    ],
+    "answer": 1,
+    "explanation": "The Suresh Tendulkar Committee (2009) departed from the purely calorie-based estimation and included expenditure on health, education, and clothing in the Poverty Line Basket."
+  },
+  {
+    "id": "pyq_sci_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "question": "Which of the following blood cells play a major role in blood clotting?",
+    "options": [
+      "Erythrocytes (RBC)",
+      "Leukocytes (WBC)",
+      "Thrombocytes (Platelets)",
+      "Lymphocytes"
+    ],
+    "answer": 2,
+    "explanation": "Thrombocytes, commonly known as platelets, are the blood cells responsible for the coagulation (clotting) of blood to prevent excessive bleeding."
+  },
+  {
+    "id": "pyq_sci_2",
+    "year": 2021,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "question": "Which of the following diseases is transmitted by the female Anopheles mosquito?",
+    "options": [
+      "Dengue",
+      "Chikungunya",
+      "Malaria",
+      "Yellow Fever"
+    ],
+    "answer": 2,
+    "explanation": "Malaria is caused by the Plasmodium parasite, which is transmitted exclusively through the bites of infected female Anopheles mosquitoes."
+  },
+  {
+    "id": "pyq_sci_3",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "question": "The working of a rocket is based on the principle of:",
+    "options": [
+      "Conservation of Mass",
+      "Conservation of Linear Momentum",
+      "Conservation of Energy",
+      "Newton's First Law"
+    ],
+    "answer": 1,
+    "explanation": "A rocket works on the principle of conservation of linear momentum, which is a direct consequence of Newton's Third Law of Motion (Action and Reaction)."
+  },
+  {
+    "id": "pyq_sci_4",
+    "year": 2020,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "question": "The sparkling of a diamond is primarily due to:",
+    "options": [
+      "Reflection",
+      "Refraction",
+      "Total Internal Reflection",
+      "Dispersion"
+    ],
+    "answer": 2,
+    "explanation": "Diamonds are cut in such a way that light entering them undergoes multiple Total Internal Reflections, causing them to sparkle brightly."
+  },
+  {
+    "id": "pyq_sci_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "question": "What is the common name for the chemical compound Calcium Sulfate Hemihydrate (CaSO4·½H2O)?",
+    "options": [
+      "Bleaching Powder",
+      "Plaster of Paris",
+      "Washing Soda",
+      "Baking Powder"
+    ],
+    "answer": 1,
+    "explanation": "Calcium Sulfate Hemihydrate is commonly known as Plaster of Paris (POP). It is prepared by heating gypsum and is used for making casts for broken bones."
+  },
+  {
+    "id": "pyq_env_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "question": "In an ecosystem, the flow of energy from one trophic level to the next is approximately:",
+    "options": [
+      "1%",
+      "10%",
+      "50%",
+      "90%"
+    ],
+    "answer": 1,
+    "explanation": "According to Lindeman's 10% law, only about 10% of the energy is transferred to the next trophic level, while 90% is lost as heat during metabolic processes."
+  },
+  {
+    "id": "pyq_env_2",
+    "year": 2021,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "question": "Which of the following is an ozone-depleting substance?",
+    "options": [
+      "Carbon Dioxide",
+      "Nitrous Oxide",
+      "Chlorofluorocarbons (CFCs)",
+      "Methane"
+    ],
+    "answer": 2,
+    "explanation": "Chlorofluorocarbons (CFCs), formerly used in refrigerants and aerosols, break down in the stratosphere and release chlorine atoms, which destroy ozone molecules."
+  },
+  {
+    "id": "pyq_env_3",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "question": "Eutrophication of a water body is caused by the excessive accumulation of:",
+    "options": [
+      "Heavy metals",
+      "Plastics",
+      "Nitrates and Phosphates",
+      "Pesticides"
+    ],
+    "answer": 2,
+    "explanation": "Eutrophication is caused by nutrient enrichment, specifically nitrates and phosphates from agricultural runoff or untreated sewage, which causes rapid algal blooms."
+  },
+  {
+    "id": "pyq_env_4",
+    "year": 2020,
+    "exam": "MPSC PSI/STI/ASO Prelims",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "question": "The Environment (Protection) Act was passed in the Indian Parliament in the year:",
+    "options": [
+      "1972",
+      "1980",
+      "1986",
+      "2002"
+    ],
+    "answer": 2,
+    "explanation": "The Environment (Protection) Act (EPA) was enacted in 1986. It acts as an umbrella legislation to protect and improve the environment."
+  },
+  {
+    "id": "pyq_env_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "question": "Which is the state bird of Maharashtra?",
+    "options": [
+      "Great Indian Bustard",
+      "Yellow-footed Green Pigeon (Hariyal)",
+      "Indian Roller",
+      "Peacock"
+    ],
+    "answer": 1,
+    "explanation": "The Yellow-footed Green Pigeon, locally known as 'Hariyal', is the state bird of Maharashtra. (The Great Indian Bustard is the state bird of Rajasthan)."
+  },
+  {
+    "id": "pyq_hr_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "The Universal Declaration of Human Rights was adopted by the UN General Assembly on:",
+    "options": [
+      "24 October 1945",
+      "10 December 1948",
+      "26 January 1950",
+      "1 January 1993"
+    ],
+    "answer": 1,
+    "explanation": "The UDHR was adopted on December 10, 1948, in Paris. This date is now celebrated as Human Rights Day."
+  },
+  {
+    "id": "pyq_hr_2",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "question": "Which of the following statements is true regarding the National Human Rights Commission (NHRC)?",
+    "options": [
+      "It is a constitutional body",
+      "Its recommendations are binding on the government",
+      "It can investigate cases that are more than 5 years old",
+      "It is a statutory recommendatory body"
+    ],
+    "answer": 3,
+    "explanation": "The NHRC is a statutory body created under the PHRA, 1993. It has no power to punish; its advice is recommendatory. It also cannot investigate incidents older than one year."
+  },
+  {
+    "id": "pyq_hr_3",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "question": "As per the POCSO Act, 2012, a child is defined as any person below the age of:",
+    "options": [
+      "14 years",
+      "16 years",
+      "18 years",
+      "21 years"
+    ],
+    "answer": 2,
+    "explanation": "The POCSO Act defines a child as any person under the age of 18 years, ensuring protection for both boys and girls from sexual abuse."
+  },
+  {
+    "id": "pyq_hr_4",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "question": "Under the SC/ST (Prevention of Atrocities) Act, 1989, anticipatory bail under Section 438 of CrPC is:",
+    "options": [
+      "Allowed with the consent of the victim",
+      "Allowed by the District Magistrate",
+      "Not allowed under any circumstances",
+      "Allowed by the High Court only"
+    ],
+    "answer": 2,
+    "explanation": "Section 18 of the PoA Act strictly prohibits the granting of anticipatory bail to any person accused of committing an offense under this act."
+  },
+  {
+    "id": "pyq_hr_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "question": "The Vishaka guidelines laid down by the Supreme Court deal with:",
+    "options": [
+      "Dowry deaths",
+      "Domestic violence",
+      "Sexual harassment of women at the workplace",
+      "Child marriage"
+    ],
+    "answer": 2,
+    "explanation": "The Vishaka Guidelines were issued by the SC in 1997 to prevent sexual harassment at workplaces, which later evolved into the POSH Act of 2013."
+  },
+  {
+    "id": "pyq_ca_1",
+    "year": 2023,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "What was the official theme of the G20 Summit held in India?",
+    "options": [
+      "Building a Better Future Together",
+      "Vasudhaiva Kutumbakam",
+      "Recover Together, Recover Stronger",
+      "Global Stability and Security"
+    ],
+    "answer": 1,
+    "explanation": "The theme of India's G20 Presidency was 'Vasudhaiva Kutumbakam', which translates to 'One Earth, One Family, One Future'."
+  },
+  {
+    "id": "pyq_ca_2",
+    "year": 2022,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "question": "Under the Ayushman Bharat PM-JAY, what is the maximum health insurance cover provided?",
+    "options": [
+      "Rs. 1 Lakh per individual",
+      "Rs. 3 Lakhs per family",
+      "Rs. 5 Lakhs per family",
+      "Rs. 10 Lakhs per family"
+    ],
+    "answer": 2,
+    "explanation": "The scheme provides a health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization."
+  },
+  {
+    "id": "pyq_ca_3",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "question": "Which organization successfully placed the James Webb Space Telescope into its intended orbit?",
+    "options": [
+      "ISRO",
+      "NASA, ESA, and CSA",
+      "Roscosmos",
+      "CNSA"
+    ],
+    "answer": 1,
+    "explanation": "The James Webb Space Telescope is a joint project of NASA, the European Space Agency (ESA), and the Canadian Space Agency (CSA)."
+  },
+  {
+    "id": "pyq_ca_4",
+    "year": 2023,
+    "exam": "MPSC Group C Prelims",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "question": "The Samruddhi Mahamarg in Maharashtra connects Mumbai to:",
+    "options": [
+      "Pune",
+      "Aurangabad",
+      "Nashik",
+      "Nagpur"
+    ],
+    "answer": 3,
+    "explanation": "The expressway is designed to connect the state capital Mumbai with the winter capital Nagpur, covering a distance of 701 km."
+  },
+  {
+    "id": "pyq_ca_5",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "question": "The Nobel Peace Prize is awarded in which city?",
+    "options": [
+      "Stockholm",
+      "Oslo",
+      "Geneva",
+      "Hague"
+    ],
+    "answer": 1,
+    "explanation": "Unlike the other Nobel Prizes which are awarded in Stockholm, Sweden, the Nobel Peace Prize is awarded in Oslo, Norway, as per Alfred Nobel's will."
+  },
+  {
+    "id": "pyq_agri_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "question": "Which of the following is NOT a Kharif crop?",
+    "options": [
+      "Paddy (Rice)",
+      "Maize",
+      "Wheat",
+      "Cotton"
+    ],
+    "answer": 2,
+    "explanation": "Wheat is a classic Rabi (winter) crop, sown in October-November and harvested in March-April. Paddy, maize, and cotton are Kharif (monsoon) crops."
+  },
+  {
+    "id": "pyq_agri_2",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "question": "Laterite soil in Maharashtra is mostly found in the districts of:",
+    "options": [
+      "Nashik and Jalgaon",
+      "Nagpur and Wardha",
+      "Ratnagiri and Sindhudurg",
+      "Pune and Ahmednagar"
+    ],
+    "answer": 2,
+    "explanation": "Laterite soils develop in areas of high rainfall and temperature. In Maharashtra, they are predominantly found in the South Konkan districts like Ratnagiri and Sindhudurg."
+  },
+  {
+    "id": "pyq_agri_3",
+    "year": 2018,
+    "exam": "MPSC Combine Prelims",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "question": "The highest percentage of irrigated area in India is accounted for by:",
+    "options": [
+      "Canals",
+      "Tanks",
+      "Wells and Tubewells",
+      "Lift Irrigation"
+    ],
+    "answer": 2,
+    "explanation": "Wells and Tubewells (groundwater) account for the majority of the irrigated area in India, making Indian agriculture heavily dependent on groundwater extraction."
+  },
+  {
+    "id": "pyq_agri_4",
+    "year": 2020,
+    "exam": "MPSC Rajyaseva Prelims",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "question": "The Minimum Support Price (MSP) for agricultural products is recommended by:",
+    "options": [
+      "NITI Aayog",
+      "Commission for Agricultural Costs and Prices (CACP)",
+      "Food Corporation of India (FCI)",
+      "NABARD"
+    ],
+    "answer": 1,
+    "explanation": "The Commission for Agricultural Costs and Prices (CACP) recommends the MSP based on various factors like cost of production, while the CCEA gives the final approval."
+  },
+  {
+    "id": "pyq_agri_5",
+    "year": 2022,
+    "exam": "MPSC Group C Prelims",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "question": "NABARD was established on the recommendation of which committee?",
+    "options": [
+      "Narasimham Committee",
+      "Sivaraman Committee",
+      "Kelkar Committee",
+      "Rangarajan Committee"
+    ],
+    "answer": 1,
+    "explanation": "NABARD was established in 1982 to act as the apex regulatory body for regional rural banks based on the recommendations of the B. Sivaraman Committee."
+  },
+  {
+    "id": "pyq_law_1",
+    "year": 2019,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "question": "Under Section 20 of the Maharashtra Land Revenue Code, 1966, all lands which are not the property of others belong to:",
+    "options": [
+      "The Central Government",
+      "The State Government",
+      "The Zilla Parishad",
+      "The Gram Panchayat"
+    ],
+    "answer": 1,
+    "explanation": "Section 20 of the MLRC clearly states that all public roads, beds of rivers, and lands not owned by individuals are the absolute property of the State Government."
+  },
+  {
+    "id": "pyq_law_2",
+    "year": 2021,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "question": "Which section of the Right to Information Act, 2005 lists the information that is exempted from disclosure?",
+    "options": [
+      "Section 4",
+      "Section 6",
+      "Section 8",
+      "Section 11"
+    ],
+    "answer": 2,
+    "explanation": "Section 8 of the RTI Act outlines specific exemptions where a public authority is not obliged to provide information (e.g., information affecting national security, cabinet papers)."
+  },
+  {
+    "id": "pyq_law_3",
+    "year": 2020,
+    "exam": "MPSC PSI/STI/ASO Mains",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "question": "Under the Maharashtra Police Act, the power to prohibit the carrying of arms to preserve public peace is vested in:",
+    "options": [
+      "The Chief Minister",
+      "The Director General of Police",
+      "The District Magistrate or Commissioner of Police",
+      "The Superintendent of Police"
+    ],
+    "answer": 2,
+    "explanation": "Section 37 of the Act grants the District Magistrate (in rural areas) or the Commissioner of Police (in cities) the power to issue prohibitory orders."
+  },
+  {
+    "id": "pyq_law_4",
+    "year": 2022,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "question": "According to the Maharashtra Right to Public Services Act, 2015, if a citizen's application is rejected, how many days do they have to file an appeal before the First Appellate Authority?",
+    "options": [
+      "15 days",
+      "30 days",
+      "45 days",
+      "60 days"
+    ],
+    "answer": 1,
+    "explanation": "The applicant can file an appeal before the First Appellate Authority within 30 days from the date of rejection or the expiry of the stipulated time limit."
+  },
+  {
+    "id": "pyq_law_5",
+    "year": 2018,
+    "exam": "MPSC Rajyaseva Mains",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "question": "Under the Prevention of Corruption Act, 1988, which state agency primarily investigates corruption cases involving state government employees in Maharashtra?",
+    "options": [
+      "Central Bureau of Investigation (CBI)",
+      "Anti-Terrorism Squad (ATS)",
+      "Anti-Corruption Bureau (ACB)",
+      "State CID"
+    ],
+    "answer": 2,
+    "explanation": "The Anti-Corruption Bureau (ACB) of the Maharashtra Police is the nodal agency tasked with investigating offenses committed by state public servants under the PCA."
+  }
+]

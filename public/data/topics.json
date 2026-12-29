@@ -1,0 +1,352 @@
+[
+  {
+    "id": "top_mhi_british",
+    "subjectId": "sub_modern_history",
+    "name": "British Conquest of India",
+    "description": "How the East India Company transformed from a trading body to the supreme ruler of India.",
+    "order": 1
+  },
+  {
+    "id": "top_mhi_social_reform",
+    "subjectId": "sub_modern_history",
+    "name": "Social Reform Movements in Maharashtra",
+    "description": "19th and 20th century reformers who challenged caste oppression, educated women, and transformed Maharashtra's society.",
+    "order": 2
+  },
+  {
+    "id": "top_mhi_1857",
+    "subjectId": "sub_modern_history",
+    "name": "Revolt of 1857",
+    "description": "The first war of independence — causes, key leaders, regional centres, and its profound impact on British governance.",
+    "order": 3
+  },
+  {
+    "id": "top_mhi_national_movement",
+    "subjectId": "sub_modern_history",
+    "name": "Indian National Movement",
+    "description": "The organised political struggle for independence through the Indian National Congress and mass agitations.",
+    "order": 4
+  },
+  {
+    "id": "top_mhi_maha_role",
+    "subjectId": "sub_modern_history",
+    "name": "Maharashtra's Role in Freedom Struggle",
+    "description": "Key contributions of Tilak, Gokhale, Savarkar, and the Pune tradition to India's independence movement.",
+    "order": 5
+  },
+  {
+    "id": "top_geo_mh_physical",
+    "subjectId": "sub_geo_mh",
+    "name": "Physical Geography",
+    "description": "Location, extent, and major physical divisions including Konkan, Sahyadri, and Maharashtra Plateau.",
+    "order": 1
+  },
+  {
+    "id": "top_geo_mh_drainage",
+    "subjectId": "sub_geo_mh",
+    "name": "Drainage System",
+    "description": "Major river systems of Maharashtra: Godavari, Krishna, Bhima, Tapi, Narmada, and Konkan rivers.",
+    "order": 2
+  },
+  {
+    "id": "top_geo_mh_climate_soil",
+    "subjectId": "sub_geo_mh",
+    "name": "Climate and Soils",
+    "description": "Climatic regions, rainfall distribution, and various soil types found across Maharashtra.",
+    "order": 3
+  },
+  {
+    "id": "top_geo_mh_agriculture_minerals",
+    "subjectId": "sub_geo_mh",
+    "name": "Agriculture and Minerals",
+    "description": "Major crops, irrigation projects, and distribution of key mineral resources in the state.",
+    "order": 4
+  },
+  {
+    "id": "top_geo_mh_population",
+    "subjectId": "sub_geo_mh",
+    "name": "Population and Social Geography",
+    "description": "Demographic profile, literacy, sex ratio, urbanization, and tribal population of Maharashtra based on 2011 Census.",
+    "order": 5
+  },
+  {
+    "id": "top_polity_framework",
+    "subjectId": "sub_polity_gov",
+    "name": "Constitutional Framework",
+    "description": "Historical background, making of the Constitution, Preamble, and Salient Features.",
+    "order": 1
+  },
+  {
+    "id": "top_polity_rights_duties",
+    "subjectId": "sub_polity_gov",
+    "name": "Fundamental Rights and Duties",
+    "description": "In-depth study of Part III (Rights), Part IV (DPSP), and Part IVA (Fundamental Duties).",
+    "order": 2
+  },
+  {
+    "id": "top_polity_union_govt",
+    "subjectId": "sub_polity_gov",
+    "name": "Union Government",
+    "description": "Executive and Legislature at the Centre: President, Prime Minister, and Parliament.",
+    "order": 3
+  },
+  {
+    "id": "top_polity_state_govt",
+    "subjectId": "sub_polity_gov",
+    "name": "State Government",
+    "description": "Executive and Legislature at the State level: Governor, Chief Minister, and State Legislature.",
+    "order": 4
+  },
+  {
+    "id": "top_polity_panchayat",
+    "subjectId": "sub_polity_gov",
+    "name": "Panchayat Raj System",
+    "description": "Local self-government, 73rd and 74th Amendments, and Panchayat Raj in Maharashtra.",
+    "order": 5
+  },
+  {
+    "id": "top_eco_planning",
+    "subjectId": "sub_eco_planning",
+    "name": "Economic Planning in India",
+    "description": "Evolution of planning, Five Year Plans, Planning Commission, and NITI Aayog.",
+    "order": 1
+  },
+  {
+    "id": "top_eco_poverty_unemp",
+    "subjectId": "sub_eco_planning",
+    "name": "Poverty and Unemployment",
+    "description": "Concepts, types, estimation committees (Tendulkar, Rangarajan), and alleviation programs.",
+    "order": 2
+  },
+  {
+    "id": "top_eco_banking",
+    "subjectId": "sub_eco_planning",
+    "name": "Banking and RBI",
+    "description": "Functions of RBI, monetary policy tools, and the history of bank nationalization.",
+    "order": 3
+  },
+  {
+    "id": "top_eco_public_finance",
+    "subjectId": "sub_eco_planning",
+    "name": "Public Finance and Taxation",
+    "description": "Government budget, types of deficits, GST, and the Finance Commission.",
+    "order": 4
+  },
+  {
+    "id": "top_eco_reforms",
+    "subjectId": "sub_eco_planning",
+    "name": "External Sector and Reforms",
+    "description": "Balance of Payments (BoP), FDI, and the LPG Reforms of 1991.",
+    "order": 5
+  },
+  {
+    "id": "top_sci_bio_anatomy",
+    "subjectId": "sub_sci_general",
+    "name": "Human Anatomy and Physiology",
+    "description": "Study of major human body systems: Digestive, Respiratory, Circulatory, and Nervous systems.",
+    "order": 1
+  },
+  {
+    "id": "top_sci_bio_diseases",
+    "subjectId": "sub_sci_general",
+    "name": "Diseases, Nutrition, and Vitamins",
+    "description": "Essential nutrients, vitamin deficiencies, and common bacterial, viral, and genetic diseases.",
+    "order": 2
+  },
+  {
+    "id": "top_sci_phy_mechanics",
+    "subjectId": "sub_sci_general",
+    "name": "Physics: Mechanics and Sound",
+    "description": "Laws of motion, work, energy, gravitation, and properties of sound waves.",
+    "order": 3
+  },
+  {
+    "id": "top_sci_phy_light",
+    "subjectId": "sub_sci_general",
+    "name": "Physics: Light and Electricity",
+    "description": "Reflection, refraction, human eye defects, electric current, and resistance.",
+    "order": 4
+  },
+  {
+    "id": "top_sci_chem_everyday",
+    "subjectId": "sub_sci_general",
+    "name": "Chemistry in Everyday Life",
+    "description": "Atomic structure, metals/non-metals, acids, bases, pH scale, and common chemical compounds.",
+    "order": 5
+  },
+  {
+    "id": "top_env_basics",
+    "subjectId": "sub_env_ecology",
+    "name": "Basics of Ecology",
+    "description": "Ecosystems, food chains, energy flow, and ecological pyramids.",
+    "order": 1
+  },
+  {
+    "id": "top_env_biodiversity",
+    "subjectId": "sub_env_ecology",
+    "name": "Biodiversity and Conservation",
+    "description": "Biodiversity hotspots, National Parks, Sanctuaries, and Tiger Reserves in India and Maharashtra.",
+    "order": 2
+  },
+  {
+    "id": "top_env_climate_change",
+    "subjectId": "sub_env_ecology",
+    "name": "Climate Change and Global Initiatives",
+    "description": "Greenhouse effect, global warming, UNFCCC, Kyoto Protocol, and Paris Agreement.",
+    "order": 3
+  },
+  {
+    "id": "top_env_pollution",
+    "subjectId": "sub_env_ecology",
+    "name": "Environmental Pollution",
+    "description": "Air, water, and soil pollution, ozone depletion, and waste management.",
+    "order": 4
+  },
+  {
+    "id": "top_env_acts",
+    "subjectId": "sub_env_ecology",
+    "name": "Environmental Acts and Policies",
+    "description": "Wildlife Protection Act 1972, Environment Protection Act 1986, and Forest Conservation Act.",
+    "order": 5
+  },
+  {
+    "id": "top_hr_international",
+    "subjectId": "sub_human_rights",
+    "name": "International Human Rights Framework",
+    "description": "Universal Declaration of Human Rights (UDHR) and major UN conventions.",
+    "order": 1
+  },
+  {
+    "id": "top_hr_women",
+    "subjectId": "sub_human_rights",
+    "name": "Women's Rights and Empowerment",
+    "description": "Domestic violence, dowry prohibition, maternity benefits, and female infanticide.",
+    "order": 2
+  },
+  {
+    "id": "top_hr_children",
+    "subjectId": "sub_human_rights",
+    "name": "Child Development and Rights",
+    "description": "Child labor, juvenile justice, POCSO Act, and malnutrition.",
+    "order": 3
+  },
+  {
+    "id": "top_hr_youth_elderly",
+    "subjectId": "sub_human_rights",
+    "name": "Youth and Elderly Welfare",
+    "description": "National Youth Policy, unemployment, and the Maintenance of Parents and Senior Citizens Act.",
+    "order": 4
+  },
+  {
+    "id": "top_hr_marginalized",
+    "subjectId": "sub_human_rights",
+    "name": "Rights of Marginalized Communities",
+    "description": "SC/ST Atrocities Act, Rights of Persons with Disabilities, and tribal welfare.",
+    "order": 5
+  },
+  {
+    "id": "top_ca_national_intl",
+    "subjectId": "sub_current_affairs",
+    "name": "National & International Events",
+    "description": "Major summits (G20, BRICS), Space missions (ISRO), and global geopolitical events.",
+    "order": 1
+  },
+  {
+    "id": "top_ca_maharashtra",
+    "subjectId": "sub_current_affairs",
+    "name": "Maharashtra State Affairs",
+    "description": "Key political events, infrastructural projects, and local policies in Maharashtra.",
+    "order": 2
+  },
+  {
+    "id": "top_ca_schemes",
+    "subjectId": "sub_current_affairs",
+    "name": "Important Government Schemes",
+    "description": "Central and State level Yojanas spanning health, agriculture, and employment.",
+    "order": 3
+  },
+  {
+    "id": "top_ca_awards",
+    "subjectId": "sub_current_affairs",
+    "name": "Major Awards and Honors",
+    "description": "Nobel Prizes, Bharat Ratna, Padma Awards, and Sahitya Akademi honors.",
+    "order": 4
+  },
+  {
+    "id": "top_ca_sports",
+    "subjectId": "sub_current_affairs",
+    "name": "Sports Events and Tournaments",
+    "description": "Olympics, Asian Games, World Cups, and notable Indian sporting achievements.",
+    "order": 5
+  },
+  {
+    "id": "top_agri_cropping",
+    "subjectId": "sub_agri_rural",
+    "name": "Agroecology and Cropping Patterns",
+    "description": "Kharif, Rabi, Zaid seasons, farming systems, and major crops of Maharashtra.",
+    "order": 1
+  },
+  {
+    "id": "top_agri_soils",
+    "subjectId": "sub_agri_rural",
+    "name": "Soils of India and Maharashtra",
+    "description": "Soil types (Regur, Laterite), soil erosion, degradation, and conservation techniques.",
+    "order": 2
+  },
+  {
+    "id": "top_agri_irrigation",
+    "subjectId": "sub_agri_rural",
+    "name": "Irrigation and Water Management",
+    "description": "Sources of irrigation, micro-irrigation (drip/sprinkler), and watershed management.",
+    "order": 3
+  },
+  {
+    "id": "top_agri_economics",
+    "subjectId": "sub_agri_rural",
+    "name": "Agricultural Economics",
+    "description": "Minimum Support Price (MSP), subsidies, food security, and APMC markets.",
+    "order": 4
+  },
+  {
+    "id": "top_agri_rural_dev",
+    "subjectId": "sub_agri_rural",
+    "name": "Rural Development & Cooperatives",
+    "description": "Role of NABARD, Panchayati Raj in agriculture, and the cooperative movement in Maharashtra.",
+    "order": 5
+  },
+  {
+    "id": "top_law_mlrc",
+    "subjectId": "sub_law_acts",
+    "name": "Maharashtra Land Revenue Code, 1966",
+    "description": "Key provisions related to land records, revenue officers, and N.A. (Non-Agricultural) permissions.",
+    "order": 1
+  },
+  {
+    "id": "top_law_rti",
+    "subjectId": "sub_law_acts",
+    "name": "Right to Information Act, 2005",
+    "description": "Important sections of the RTI Act and specifics regarding the State Information Commission.",
+    "order": 2
+  },
+  {
+    "id": "top_law_pca",
+    "subjectId": "sub_law_acts",
+    "name": "Prevention of Corruption Act, 1988",
+    "description": "Definitions of public servants, offenses, penalties, and the role of the ACB.",
+    "order": 3
+  },
+  {
+    "id": "top_law_police",
+    "subjectId": "sub_law_acts",
+    "name": "Maharashtra Police Act, 1951",
+    "description": "Organization of the police force, powers of officers, and maintenance of public order.",
+    "order": 4
+  },
+  {
+    "id": "top_law_rts",
+    "subjectId": "sub_law_acts",
+    "name": "Right to Public Services Act, 2015",
+    "description": "Maharashtra Guarantee of Public Services Act: Time-bound delivery and penalties for delay.",
+    "order": 5
+  }
+]

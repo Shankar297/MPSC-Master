@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "fc_mhi_1",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "In which year was the British East India Company established?",
+    "back": "1600 — by a Royal Charter of Queen Elizabeth I on 31 December 1600.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_2",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "The Battle of Plassey (1757) — Who betrayed Siraj-ud-Daulah?",
+    "back": "Mir Jafar, the commander of Siraj-ud-Daulah's army, betrayed him and colluded with Robert Clive. After Siraj's defeat and execution, Mir Jafar was installed as the puppet Nawab of Bengal.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_3",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "What was granted to the British EIC by the Treaty of Allahabad (1765)?",
+    "back": "The Diwani rights (right to collect land revenue) over Bengal, Bihar, and Orissa — granted by Mughal Emperor Shah Alam II after British victory at the Battle of Buxar (1764).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_4",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "What is the Doctrine of Lapse and who introduced it?",
+    "back": "A policy introduced by Lord Dalhousie (1848-1856): if a ruler died without a natural male heir, the state would be annexed by British. Adopted sons were NOT recognised. First state annexed: Satara (1848).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_5",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "Which treaty ended the Third Anglo-Maratha War (1817-18) and what happened to Peshwa Baji Rao II?",
+    "back": "Baji Rao II surrendered on June 2, 1818 (no formal treaty). He was exiled to Bithur near Kanpur with a pension of Rs. 8 lakhs/year. The Peshwaship was abolished. Maharashtra came under British Bombay Presidency.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_6",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "What was the Subsidiary Alliance? Name the first state to accept it.",
+    "back": "Introduced by Lord Wellesley: Indian rulers accepted British troops in their territory, paid for them, had no independent foreign policy. First state: Hyderabad (1798).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_7",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "What were the major modernising contributions of Lord Dalhousie?",
+    "back": "Railways (first line: Bombay-Thane, 1853), Electric Telegraph (1851), Post Office Act (1854), Wood's Education Despatch (1854), Roorkee Engineering College (1847).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_8",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "The Convention of Wadgaon (1779) — which war and what was its significance?",
+    "back": "First Anglo-Maratha War (1775-1782). British forces were surrounded by Marathas near Pune and forced to surrender all gains since 1773 — a humiliating British defeat. The war ended with Treaty of Salbai (1782) restoring status quo.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_9",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "Which British battle victory is described by Arthur Wellesley (later Duke of Wellington) as his 'finest'?",
+    "back": "Battle of Assaye (1803) during the Second Anglo-Maratha War — where he defeated the combined forces of Scindia and Bhonsle. Wellesley also defeated Napoleon at Waterloo (1815).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_10",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_british",
+    "front": "When and how did Bombay come under British control?",
+    "back": "Bombay was given to England as part of the dowry of Portuguese Princess Catherine of Braganza when she married King Charles II in 1661. In 1668, Charles II transferred Bombay to the EIC for an annual rent of £10.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_11",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "When and where was the Satyashodhak Samaj founded, and by whom?",
+    "back": "Founded by Mahatma Jyotirao Phule on 24 September 1873 in Pune. Its goal was to liberate Shudras and Ati-Shudras from Brahminical exploitation through education and rational thinking.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_12",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "What is the significance of Gulamgiri (1873) by Jyotirao Phule?",
+    "back": "Gulamgiri (Slavery) compared the caste system in India to racial slavery in America. Dedicated to American abolitionists. Argued that Shudras were enslaved by Brahmin supremacy just as Blacks were enslaved by whites.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_13",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "What was the Mahad Satyagraha (1927) and who led it?",
+    "back": "Led by Dr. B.R. Ambedkar at Mahad, Raigad district. It was a Satyagraha for Dalits' right to use the Chavadar Tank (public water tank). Ambedkar also burned the Manusmriti at this event on December 25, 1927.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_14",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "What was the Poona Pact (1932) and what was its outcome?",
+    "back": "Agreement between Gandhi (who was fasting) and Ambedkar: Dalits gave up separate electorates (granted by Communal Award) in exchange for increased reserved seats in provincial legislatures — from 71 to 148.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_15",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "Name Pandita Ramabai's two key institutions and their purpose.",
+    "back": "1. Sharada Sadan (1889, Pune): School and home for upper-caste Hindu widows. 2. Mukti Mission (1898, Kedgaon): For rescued women — former devadasis, child wives, famine victims. She also translated the Bible into Marathi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_16",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "What was Gopal Ganesh Agarkar's fundamental difference with Tilak?",
+    "back": "Agarkar: Social reform must come FIRST — a socially unjust society cannot use political freedom. Tilak: Political freedom (Swaraj) must come FIRST, then social reform. Agarkar founded Sudharak (1888) to promote his views.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_17",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "What is 'Stri Purush Tulana' and who wrote it?",
+    "back": "Written by Tarabai Shinde in 1882. It is one of India's earliest feminist texts, comparing the social treatment of men and women — exposing the double standards that condemned widows while excusing men for the same behaviour.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_18",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "When did Dr. Ambedkar convert to Buddhism? Where and on what occasion?",
+    "back": "October 14, 1956 (Vijayadashami/Dussehra) at Nagpur. About 6 lakh followers converted with him. This day is observed as 'Dhamma Chakra Pravartan Din'. Ambedkar passed away 65 days later on December 6, 1956 (Mahaparinirvan Din).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_19",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "Who was Anandibai Joshi and what is her distinction?",
+    "back": "Anandibai Joshi (1865-1887) was the first Indian woman to earn a Western medical degree — from the Women's Medical College of Pennsylvania, USA in 1886. She died tragically at age 22 from tuberculosis.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_20",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_social_reform",
+    "front": "Ambedkar's first newspaper (1920) — name and meaning?",
+    "back": "Mooknayak (1920), meaning 'Leader of the Dumb/Silent' — referring to the voiceless Dalit community. It was the first newspaper specifically for the Dalit community in Maharashtra.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_21",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "Who was Mangal Pandey and what did he do?",
+    "back": "Mangal Pandey was a sepoy of the 34th Bengal Native Infantry. On March 29, 1857, he attacked British officers at Barrackpore, protesting the greased cartridges issue. He was hanged on April 8, 1857 — the first martyr of the 1857 Revolt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_22",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "Who was the nominal leader vs real military leader of the 1857 revolt at Delhi?",
+    "back": "Nominal leader: Bahadur Shah Zafar II (last Mughal Emperor — a poet, not a soldier). Real military leader: Bakht Khan, a subedar of Bengal Artillery who commanded the rebel forces at Delhi.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_23",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "What happened to Bahadur Shah Zafar II after the revolt?",
+    "back": "Captured at Humayun's Tomb by Lt. Hudson. His two sons were shot by Hudson. Bahadur Shah Zafar was tried for treason and exiled to Rangoon (Burma), where he died on November 7, 1862 — the last Mughal Emperor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_24",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "What was the Government of India Act, 1858 and what key change did it make?",
+    "back": "Passed as a direct consequence of the 1857 Revolt. Dissolved the East India Company. Power transferred to the British Crown. Secretary of State for India appointed in London. Governor-General also became Viceroy. First Viceroy: Lord Canning.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_25",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "Why did the sepoys from Awadh have a special grievance in 1857?",
+    "back": "A large number of the Company's sepoys came from Awadh. They were proud of their home state. Lord Dalhousie's annexation of Awadh in 1856 on grounds of 'misgovernance' felt like a personal humiliation — their native land was taken away by the same army they served in.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_26",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "How did Rani Lakshmibai die and when?",
+    "back": "Rani Lakshmibai died fighting in battle at Kotah-ki-Serai near Gwalior on June 18, 1858. She was fighting General Hugh Rose's British forces. Rose himself praised her as 'the best and bravest military leader of the rebels'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_27",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "What was the immediate cause of the 1857 Revolt?",
+    "back": "The greased cartridges issue: The new Enfield rifles required soldiers to bite off cartridge ends rumoured to be greased with beef fat (offensive to Hindus) and pork fat (offensive to Muslims). Mangal Pandey's protest at Barrackpore triggered the revolt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_28",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "Who continued guerrilla warfare after the 1857 Revolt and when was he captured?",
+    "back": "Tantia Tope (real name: Ramchandra Pandurang Yevalekar) continued guerrilla warfare for over a year after the main revolt. He was captured (betrayed by Man Singh) and hanged on April 18, 1859.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_29",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "V.D. Savarkar vs British perspective on the 1857 Revolt — what did each call it?",
+    "back": "Savarkar (1909 book): 'First War of Indian Independence'. British: 'Sepoy Mutiny'. R.C. Majumdar disagreed with 'First War' — said it lacked a national character as it was limited geographically and led by princes seeking to restore their own power.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_30",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_1857",
+    "front": "Which regions of India did NOT join the 1857 Revolt?",
+    "back": "South India (Bombay and Madras Presidencies), Punjab (Sikhs fought for British), Bengal, Rajputana (most states), and Hyderabad remained largely peaceful. This limited geographic spread was a key reason the revolt failed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_31",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "Who founded the INC, when, where, and who was the first president?",
+    "back": "Founded by A.O. Hume (retired British ICS officer) on December 28, 1885 in Bombay at Gokuldas Tejpal Sanskrit College. First President: W.C. (Womesh Chunder) Banerjee.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_32",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "What was the Surat Split of 1907?",
+    "back": "At the 1907 Surat Session, Congress split between Moderates (Gokhale, Mehta) who wanted gradual constitutional reform, and Extremists (Tilak) who wanted Swaraj through mass agitation. The split weakened nationalism and pleased the British.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_33",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "What was the Non-Cooperation Movement (1920-22)? Why was it withdrawn?",
+    "back": "Launched September 1920 (Calcutta Special Session), formally adopted at Nagpur Session (December 1920). Programme: Boycott of British titles, courts, schools, legislatures. Withdrawn: After Chauri Chaura incident (Feb 5, 1922) where 22 policemen were burned alive in Gorakhpur, UP.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_34",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "What was the Gandhi-Irwin Pact (1931)?",
+    "back": "Signed March 5, 1931 between Gandhi and Viceroy Lord Irwin. Gandhi: suspended Civil Disobedience Movement, agreed to attend Second Round Table Conference. British: released political prisoners (not those convicted of violence), allowed coastal salt collection.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_35",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "When was the Quit India Movement launched, where, and what was Gandhi's slogan?",
+    "back": "Launched on August 8, 1942 at Gowalia Tank (August Kranti Maidan), Bombay. Gandhi's slogan: 'Do or Die' (Karo ya Maro). Congress leaders were arrested on August 9, 1942. Aruna Asaf Ali hoisted the Congress flag.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_36",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "Who was the 'Heroine of the Quit India Movement' and why?",
+    "back": "Aruna Asaf Ali — when all major Congress leaders were arrested on August 9, 1942, she hoisted the Congress tricolour at Gowalia Tank (now August Kranti Maidan), Bombay, becoming a symbol of defiant resistance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_37",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "What was the 'Drain of Wealth' theory and who presented it?",
+    "back": "Dadabhai Naoroji, the 'Grand Old Man of India', presented the Drain of Wealth theory — calculating how Britain systematically transferred (drained) India's wealth through unfair trade policies, high salaries for British officials, and Home Charges.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_38",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "The 'Lal-Bal-Pal' trio — who were they and what did they represent?",
+    "back": "Lala Lajpat Rai (Punjab), Bal Gangadhar Tilak (Maharashtra), Bipin Chandra Pal (Bengal). They led the Extremist faction of the INC (1905-1919), demanding Swaraj through mass agitation, Swadeshi, Boycott and National Education.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_39",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "The Cripps Mission (1942) — what did it offer and why did Congress reject it?",
+    "back": "Sir Stafford Cripps offered post-war Dominion status and a Constituent Assembly — but British control to continue during WWII. Gandhi called it 'a post-dated cheque on a failing bank'. Congress rejected it, leading to the Quit India Movement.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_40",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_national_movement",
+    "front": "When and why did the Swadeshi Movement start?",
+    "back": "Started in 1905 in response to Lord Curzon's Partition of Bengal (effected October 16, 1905). Indians boycotted British goods, promoted Indian-made (Swadeshi) products. Movement was led by Tilak, Bipin Chandra Pal, Aurobindo Ghosh in Bengal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_41",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "Tilak's famous slogan — state it and relate it to his ideology.",
+    "back": "'Swaraj is my birthright and I shall have it!' — Tilak's most famous political declaration. It embodied his belief that Indians had an inherent, inalienable right to self-governance and that they should fight assertively — not beg — for it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_mhi_42",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What is Gita Rahasya and when and where did Tilak write it?",
+    "back": "Gita Rahasya (Secret of the Gita) — Tilak's commentary on the Bhagavad Gita. Written during his imprisonment in Mandalay, Burma (1908-1914). Published in 1915. Argued the Gita's main teaching is Karma Yoga (action), not renunciation — a justification for active resistance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_43",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What was Gokhale's Servants of India Society (1905)?",
+    "back": "Founded by G.K. Gokhale in 1905 in Pune. Members took vows of poverty and dedicated their lives to India's service. Unlike political organisations, it focused on selfless social service. Gandhi was deeply influenced by it when setting up his own ashrams.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_44",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What is V.D. Savarkar's political ideology 'Hindutva'? When was it articulated?",
+    "back": "Hindutva (Hindu-ness) — political ideology of Hinduism as the foundation of Indian nationhood. Articulated in Savarkar's 1923 book 'Essentials of Hindutva' (later 'Hindutva: Who is a Hindu?'). It argued India's identity is inseparable from Hindu civilisation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_45",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "Vasudeo Balwant Phadke — why is he called the 'Father of Armed Revolution in Maharashtra'?",
+    "back": "Phadke organised the first armed uprising against British rule in Maharashtra in 1879, mobilising the Ramoshi community. He was eventually captured and exiled to Aden (Yemen) where he died in 1883. His revolt predates and inspires all subsequent armed revolutionary activity in Maharashtra.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_46",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "The Chaphekar Brothers — who were they and what did they do?",
+    "back": "Damodhar, Balkrishna, and Vasudeo Chaphekar. They assassinated British Plague Commissioner W.C. Rand and Lieutenant Ayerst in Pune on June 22, 1897 (Queen Victoria's Diamond Jubilee day). All three brothers were hanged. Their act was the first political assassination in modern Maharashtra.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_47",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What was the Home Rule League and who founded it in Maharashtra?",
+    "back": "Bal Gangadhar Tilak founded the Home Rule League in April 1916 in Pune, demanding self-governance within the British Empire. Annie Besant founded a separate Home Rule League in September 1916 in Madras. Together they ran a powerful national campaign.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_48",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "Name the two newspapers founded by Tilak and Agarkar in 1881.",
+    "back": "Kesari (Marathi, meaning 'Lion') and Mahratta (English). Both were co-founded in 1881. Kesari became the most widely circulated Marathi newspaper and Tilak's primary platform for nationalist politics. After parting with Agarkar, Tilak controlled both papers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_mhi_49",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What was the Mulshi Satyagraha (1921-1924)?",
+    "back": "Led by Senapati Bapat (Pandurang Mahadev Bapat) against the Tata Power Company's dam at Mulshi, Pune district. Farmers were to be displaced without adequate compensation. One of India's first environmental and anti-displacement movements. Ultimately unsuccessful but historically significant.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_mhi_50",
+    "subjectId": "sub_modern_history",
+    "topicId": "top_mhi_maha_role",
+    "front": "What do the titles 'Lokmanya' and 'Veer' signify and for whom?",
+    "back": "Lokmanya = 'Accepted/respected by the people' — given to Bal Gangadhar Tilak. Veer = 'Brave/Heroic' — given to V.D. Savarkar. Both titles were conferred by the people as marks of deep respect for their sacrifices and contributions to India's independence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_1",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "front": "What is the total area of Maharashtra and its national rank?",
+    "back": "Area: 3,07,713 sq. km. Rank: 3rd (after Rajasthan and Madhya Pradesh).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_2",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "front": "Name the 6 administrative divisions of Maharashtra.",
+    "back": "Konkan, Pune, Nashik, Aurangabad (Chhatrapati Sambhajinagar), Amravati, and Nagpur.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_3",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "front": "Which is the highest peak in Maharashtra and in which district?",
+    "back": "Kalsubai (1646m), located in Ahmednagar district.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_4",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "front": "Which two cities are connected by the Bhor Ghat?",
+    "back": "Mumbai and Pune.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_5",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_physical",
+    "front": "The Harishchandra-Balaghat range separates which two river basins?",
+    "back": "Godavari basin (North) and Bhima basin (South).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_6",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "front": "What percentage of Maharashtra's area is covered by the Godavari basin?",
+    "back": "Approximately 49%.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_7",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "front": "Name the rivers that form the Pranhita river.",
+    "back": "Wardha and Wainganga.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_8",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "front": "Where does the Krishna river originate in Maharashtra?",
+    "back": "Mahabaleshwar (Satara district).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_9",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "front": "Which river forms the southern boundary of Maharashtra?",
+    "back": "Terekhol river.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_10",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_drainage",
+    "front": "Why do Tapi and Narmada flow westwards?",
+    "back": "Because they flow through rift valleys created by geological faulting.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_11",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "front": "Which place in Maharashtra records the highest rainfall?",
+    "back": "Amboli in Sindhudurg district (>7000 mm).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_12",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "front": "What causes the Rain Shadow region in Maharashtra?",
+    "back": "The Sahyadri mountains block the moisture-laden South-West monsoon winds from the Arabian Sea.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_13",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "front": "What is the parent rock of Black Cotton Soil in Maharashtra?",
+    "back": "Basalt (Deccan Trap).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_14",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "front": "In which region is Laterite (Jambhi) soil predominantly found?",
+    "back": "South Konkan (Ratnagiri and Sindhudurg districts).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_15",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_climate_soil",
+    "front": "Why is Eastern Vidarbha known for rice cultivation?",
+    "back": "Presence of water-retaining red/yellow soils and high rainfall from both branches of the monsoon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_16",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "front": "Which district is famous for Banana cultivation?",
+    "back": "Jalgaon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_17",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "front": "The Jayakwadi Dam (Nath Sagar) is built on which river?",
+    "back": "Godavari (at Paithan in Aurangabad).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_18",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "front": "Which region of Maharashtra holds over 60% of its mineral wealth?",
+    "back": "Eastern Vidarbha.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_19",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "front": "Where are the major coal deposits found in Maharashtra?",
+    "back": "The Wardha river valley (Chandrapur, Yavatmal, Nagpur).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_20",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_agriculture_minerals",
+    "front": "Bauxite is primarily found in which two regions of Maharashtra?",
+    "back": "South Konkan (Ratnagiri, Sindhudurg, Raigad) and Kolhapur.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_21",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "front": "According to the 2011 Census, which district had the lowest population density?",
+    "back": "Gadchiroli (74 persons per sq. km).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_22",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "front": "Why does Ratnagiri have a sex ratio greater than 1000?",
+    "back": "Due to the out-migration of working-age males to Mumbai for employment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_geo_mh_23",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "front": "Which district has the highest percentage of Scheduled Tribe (ST) population?",
+    "back": "Nandurbar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_geo_mh_24",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "front": "Name the three PVTGs (Particularly Vulnerable Tribal Groups) in Maharashtra.",
+    "back": "Katkari, Kolam, and Madia Gond.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_geo_mh_25",
+    "subjectId": "sub_geo_mh",
+    "topicId": "top_geo_mh_population",
+    "front": "What was the urbanization percentage of Maharashtra in 2011?",
+    "back": "45.2%.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_1",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "front": "Who was the temporary President of the first meeting of the Constituent Assembly?",
+    "back": "Dr. Sachchidananda Sinha (elected on Dec 9, 1946, following the French practice of electing the oldest member).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_2",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "front": "Which three words were added to the Preamble by the 42nd Amendment (1976)?",
+    "back": "Socialist, Secular, and Integrity.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_3",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "front": "How much time did it take to draft the Indian Constitution?",
+    "back": "2 years, 11 months, and 18 days.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_4",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "front": "Which case established that the Preamble IS a part of the Constitution?",
+    "back": "Kesavananda Bharati Case (1973).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_polity_5",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_framework",
+    "front": "Who moved the 'Objective Resolution' in the Constituent Assembly?",
+    "back": "Jawaharlal Nehru (on December 13, 1946).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_6",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "front": "Which part and articles contain the Fundamental Rights?",
+    "back": "Part III, Articles 12 to 35.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_7",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "front": "Which Fundamental Rights cannot be suspended during a National Emergency?",
+    "back": "Articles 20 (protection in respect of conviction) and 21 (Right to Life and Personal Liberty).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_polity_8",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "front": "From which country is the concept of DPSP borrowed?",
+    "back": "Ireland (Irish Constitution).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_9",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "front": "Which committee recommended the addition of Fundamental Duties?",
+    "back": "Swaran Singh Committee (added by 42nd Amendment, 1976).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_10",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_rights_duties",
+    "front": "What does Article 32 relate to?",
+    "back": "Right to Constitutional Remedies (power of SC to issue writs). Dr. Ambedkar called it the 'heart and soul of the Constitution'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_11",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "front": "What is the minimum age to be elected as President of India?",
+    "back": "35 years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_12",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "front": "Who decides if a bill is a Money Bill?",
+    "back": "The Speaker of the Lok Sabha.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_13",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "front": "What is the maximum gap allowed between two sessions of Parliament?",
+    "back": "6 months.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_14",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "front": "On what ground can the President of India be impeached?",
+    "back": "'Violation of the Constitution' (Article 61).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_polity_15",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_union_govt",
+    "front": "Do nominated members of the Rajya Sabha vote in the Presidential election?",
+    "back": "No. Only elected members of Parliament and State Assemblies vote.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_polity_16",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "front": "What is the strength of the Maharashtra Legislative Assembly (Vidhan Sabha)?",
+    "back": "288 members.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_17",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "front": "Which article grants Ordinance making power to the Governor?",
+    "back": "Article 213.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_18",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "front": "Name any 3 states with a bicameral legislature.",
+    "back": "Maharashtra, Uttar Pradesh, Bihar, Karnataka, Andhra Pradesh, Telangana.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_19",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "front": "Who appoints the Advocate General of the State?",
+    "back": "The Governor (under Article 165).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_20",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_state_govt",
+    "front": "Can the Governor pardon a death sentence?",
+    "back": "No. He can only commute or remit it. Only the President can pardon a death sentence.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_polity_21",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "front": "Which committee first recommended a 3-tier Panchayat Raj system?",
+    "back": "Balwant Rai Mehta Committee (1957).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_22",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "front": "When is National Panchayati Raj Day celebrated?",
+    "back": "April 24 (marking the enactment of the 73rd Amendment in 1993).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_23",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "front": "In Maharashtra, what percentage of Panchayat seats are reserved for women?",
+    "back": "50%.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_polity_24",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "front": "Who is the administrative head of a Zilla Parishad in Maharashtra?",
+    "back": "Chief Executive Officer (CEO), usually an IAS officer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_polity_25",
+    "subjectId": "sub_polity_gov",
+    "topicId": "top_polity_panchayat",
+    "front": "The Panchayat Raj structure in Maharashtra is based on the report of which state-level committee?",
+    "back": "Vasantrao Naik Committee (1960).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_eco_1",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "front": "Which Five Year Plan was based on the Harrod-Domar model?",
+    "back": "The First Five Year Plan (1951-1956).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_2",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "front": "When did the 'Plan Holiday' occur in India?",
+    "back": "Between 1966 and 1969, following the failure of the Third Plan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_3",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "front": "What was the main slogan of the Fifth Five Year Plan?",
+    "back": "'Garibi Hatao' (Eradicate Poverty).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_4",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "front": "When was NITI Aayog formed?",
+    "back": "January 1, 2015.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_5",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_planning",
+    "front": "Who serves as the Chairperson of NITI Aayog?",
+    "back": "The Prime Minister of India.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_6",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "front": "What is Absolute Poverty?",
+    "back": "A condition where a person lacks the basic necessities for survival (food, shelter, clothing). Measured by a Poverty Line.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_7",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "front": "What does the Gini Coefficient measure?",
+    "back": "Income inequality within a population (Relative Poverty). Ranges from 0 (perfect equality) to 1 (perfect inequality).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_8",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "front": "Which committee estimated India's poverty at 21.9% for 2011-12?",
+    "back": "The Suresh Tendulkar Committee (2009).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_eco_9",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "front": "What is Disguised Unemployment?",
+    "back": "When more people are employed in a job than required. Their marginal productivity is zero. Common in Indian agriculture.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_10",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_poverty_unemp",
+    "front": "What is Frictional Unemployment?",
+    "back": "Temporary unemployment that occurs when a person is transitioning between jobs or entering the workforce. Also called Search Unemployment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_11",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "front": "When was the Reserve Bank of India established and nationalized?",
+    "back": "Established: April 1, 1935. Nationalized: January 1, 1949.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_12",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "front": "What does CRR stand for and what is its purpose?",
+    "back": "Cash Reserve Ratio. It is the percentage of deposits banks must keep as cash with RBI. Used to control money supply.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_13",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "front": "If RBI wants to control inflation, what will it do to the Repo Rate?",
+    "back": "It will INCREASE the Repo Rate (making borrowing expensive, reducing money supply).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_14",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "front": "What are Open Market Operations (OMO)?",
+    "back": "The buying and selling of government securities by the RBI in the open market to regulate money supply.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_eco_15",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_banking",
+    "front": "Name two Qualitative tools of Monetary Policy.",
+    "back": "Margin Requirements, Moral Suasion, and Priority Sector Lending.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_eco_16",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "front": "Define Fiscal Deficit.",
+    "back": "Total Expenditure minus Total Receipts (excluding borrowings). It indicates the total borrowing requirement of the government.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_17",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "front": "How is Primary Deficit calculated?",
+    "back": "Primary Deficit = Fiscal Deficit minus Interest Payments.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_eco_18",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "front": "When was GST implemented in India and via which amendment?",
+    "back": "July 1, 2017 via the 101st Constitutional Amendment Act.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_19",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "front": "Name three items currently kept outside the GST framework.",
+    "back": "Petrol/Diesel, Aviation Fuel, Natural Gas, and Alcoholic liquor for human consumption.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_20",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_public_finance",
+    "front": "What devolution percentage did the 15th Finance Commission recommend for states?",
+    "back": "41% of the divisible pool of central taxes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_21",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "front": "In what year were the LPG reforms introduced in India?",
+    "back": "1991.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_22",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "front": "What was the immediate cause of the 1991 economic reforms?",
+    "back": "A severe Balance of Payments (BoP) crisis where forex reserves dropped to critically low levels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_23",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "front": "What does 'Disinvestment' mean in the context of Privatization?",
+    "back": "Selling a part of the government's equity (shares) in Public Sector Undertakings to the private sector.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_eco_24",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "front": "What does LPG stand for in the context of the 1991 reforms?",
+    "back": "Liberalization, Privatization, and Globalization.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_eco_25",
+    "subjectId": "sub_eco_planning",
+    "topicId": "top_eco_reforms",
+    "front": "Who was the Finance Minister during the 1991 LPG reforms?",
+    "back": "Dr. Manmohan Singh.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_1",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "front": "What type of blood does the pulmonary artery carry?",
+    "back": "Deoxygenated blood (from the heart to the lungs).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_2",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "front": "What is the normal human blood pressure?",
+    "back": "120/80 mmHg (Systolic/Diastolic).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_3",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "front": "Where does the digestion of carbohydrates (starch) begin in the human body?",
+    "back": "In the mouth (by salivary amylase).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_4",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "front": "What is the role of Bile in digestion?",
+    "back": "Emulsification of large fat globules into smaller droplets.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_5",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_anatomy",
+    "front": "Which organ secretes Insulin?",
+    "back": "The Pancreas.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_6",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "front": "Name the four fat-soluble vitamins.",
+    "back": "Vitamins A, D, E, and K (KEDA).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_7",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "front": "Which vitamin deficiency causes Scurvy?",
+    "back": "Vitamin C (Ascorbic Acid).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_8",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "front": "Pernicious anemia is caused by a deficiency of which vitamin?",
+    "back": "Vitamin B12 (Cyanocobalamin).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_sci_9",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "front": "Is Tuberculosis (TB) a bacterial or viral disease?",
+    "back": "Bacterial (caused by Mycobacterium tuberculosis).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_10",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_bio_diseases",
+    "front": "Which mosquito is the vector for Malaria?",
+    "back": "Female Anopheles mosquito.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_11",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "front": "What does Newton's First Law of Motion describe?",
+    "back": "The Law of Inertia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_12",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "front": "Does mass or weight change when you go to the Moon?",
+    "back": "Weight changes (it decreases). Mass remains constant.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_13",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "front": "Are sound waves transverse or longitudinal?",
+    "back": "Longitudinal mechanical waves.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_14",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "front": "The pitch of a sound is determined by its ________.",
+    "back": "Frequency.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_15",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_mechanics",
+    "front": "In which medium does sound travel the fastest: solid, liquid, or gas?",
+    "back": "Solid.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_16",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "front": "Mirages and the sparkling of diamonds are examples of which optical phenomenon?",
+    "back": "Total Internal Reflection (TIR).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_17",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "front": "Why does the sky appear blue?",
+    "back": "Due to the scattering of light by the atmosphere.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_18",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "front": "Which lens is used to correct Myopia (near-sightedness)?",
+    "back": "Concave lens.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_19",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "front": "What happens to the focal length of the eye lens when looking at distant objects?",
+    "back": "It increases (the lens becomes thinner and flatter).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_sci_20",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_phy_light",
+    "front": "Which part of the eye is donated during an eye transplant?",
+    "back": "The Cornea.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_sci_21",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "front": "Who discovered the neutron?",
+    "back": "James Chadwick.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_sci_22",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "front": "What is the chemical name and formula for Baking Soda?",
+    "back": "Sodium Bicarbonate (NaHCO3).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_sci_23",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "front": "What color does blue litmus paper turn in the presence of an acid?",
+    "back": "Red.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_24",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "front": "What is the pH of pure, neutral water?",
+    "back": "Exactly 7.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_sci_25",
+    "subjectId": "sub_sci_general",
+    "topicId": "top_sci_chem_everyday",
+    "front": "Plaster of Paris is made by heating which mineral?",
+    "back": "Gypsum.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_1",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "front": "What does the 10% law of energy transfer state?",
+    "back": "Only 10% of energy is transferred from one trophic level to the next higher level. The rest is lost as heat.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_2",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "front": "Which ecological pyramid is always upright?",
+    "back": "The Pyramid of Energy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_3",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "front": "What is the difference between a food chain and a food web?",
+    "back": "A food chain is a single linear pathway of energy. A food web is a complex, interconnected network of food chains.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_4",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "front": "Fungi and bacteria play what role in an ecosystem?",
+    "back": "Decomposers (breaking down dead organic matter and recycling nutrients).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_5",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_basics",
+    "front": "Who coined the term 'Ecosystem'?",
+    "back": "A.G. Tansley (1935).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_6",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "front": "How many National Parks are there in Maharashtra?",
+    "back": "Six (6).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_7",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "front": "Name the state animal, bird, and tree of Maharashtra.",
+    "back": "Animal: Indian Giant Squirrel (Shekru). Bird: Yellow-footed Green Pigeon (Hariyal). Tree: Mango.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_8",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "front": "Is a Zoo an example of In-situ or Ex-situ conservation?",
+    "back": "Ex-situ (off-site) conservation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_9",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "front": "Which is the oldest and largest National Park in Maharashtra?",
+    "back": "Tadoba National Park (Chandrapur).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_10",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_biodiversity",
+    "front": "The Kaas Plateau is located in which district of Maharashtra?",
+    "back": "Satara.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_11",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "front": "Name the 4 major greenhouse gases.",
+    "back": "Carbon Dioxide (CO2), Methane (CH4), Nitrous Oxide (N2O), and Fluorinated gases (CFCs/HFCs).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_12",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "front": "What does the Montreal Protocol regulate?",
+    "back": "Ozone Depleting Substances (ODS) like CFCs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_13",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "front": "What is the key difference between the Kyoto Protocol and the Paris Agreement regarding emission targets?",
+    "back": "Kyoto had binding targets only for rich countries. Paris uses voluntary 'Nationally Determined Contributions' (NDCs) for ALL countries.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_14",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "front": "Where is the protective Ozone layer located in the atmosphere?",
+    "back": "The Stratosphere.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_15",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_climate_change",
+    "front": "What was the main outcome of the 1992 Earth Summit in Rio?",
+    "back": "The creation of UNFCCC, CBD, and UNCCD.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_16",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "front": "What does a high BOD (Biological Oxygen Demand) indicate?",
+    "back": "High levels of organic pollution (like sewage) in a water body.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_17",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "front": "What two gases are the primary causes of Acid Rain?",
+    "back": "Sulfur Dioxide (SO2) and Nitrogen Oxides (NOx).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_18",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "front": "Define Eutrophication.",
+    "back": "Excessive nutrient enrichment (nitrates/phosphates) in a water body causing rapid algal blooms and oxygen depletion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_19",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "front": "What heavy metal poisoning causes Minamata disease?",
+    "back": "Mercury (Methylmercury).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_20",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_pollution",
+    "front": "What is Biomagnification?",
+    "back": "The increasing concentration of toxic substances (like DDT or mercury) in organisms at higher trophic levels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_21",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "front": "In what year was the Environment (Protection) Act enacted?",
+    "back": "1986.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_22",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "front": "What is EPR in the context of E-Waste management?",
+    "back": "Extended Producer Responsibility (holding manufacturers responsible for end-of-life disposal).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_env_23",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "front": "The Wildlife Protection Act was enacted in which year?",
+    "back": "1972.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_env_24",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "front": "Which DPSP article directs the State to protect the environment?",
+    "back": "Article 48A.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_env_25",
+    "subjectId": "sub_env_ecology",
+    "topicId": "top_env_acts",
+    "front": "The National Biodiversity Authority (NBA) is headquartered where?",
+    "back": "Chennai.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_1",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "front": "When was the Universal Declaration of Human Rights adopted?",
+    "back": "December 10, 1948.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_2",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "front": "How many articles does the UDHR contain?",
+    "back": "30 Articles.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_3",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "front": "What three documents make up the International Bill of Human Rights?",
+    "back": "UDHR, ICCPR, and ICESCR.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_4",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "front": "Who appoints the Chairperson of the NHRC?",
+    "back": "The President (on the recommendation of a committee headed by the PM).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_5",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_international",
+    "front": "What is the time limit for the NHRC to investigate an incident?",
+    "back": "Within one year of its occurrence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_6",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "front": "Which Supreme Court guidelines relate to sexual harassment at the workplace?",
+    "back": "The Vishaka Guidelines.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_7",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "front": "What is the duration of paid maternity leave under the 2017 Amendment Act?",
+    "back": "26 weeks (for the first two children).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_8",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "front": "Which section of the IPC deals with 'Dowry Death'?",
+    "back": "Section 304B.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_9",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "front": "A death is considered a dowry death if it occurs within how many years of marriage?",
+    "back": "7 years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_10",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_women",
+    "front": "Is the Domestic Violence Act of 2005 primarily a civil or criminal law?",
+    "back": "Civil law (provides protection orders, residence, etc.).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_11",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "front": "Article 24 prohibits child labor below what age?",
+    "back": "14 years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_12",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "front": "Under the POCSO Act, what is the age limit defining a 'child'?",
+    "back": "Below 18 years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_13",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "front": "Is the POCSO Act gender-neutral?",
+    "back": "Yes (protects both boys and girls).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_14",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "front": "Under the Juvenile Justice Act 2015, what age group can be tried as adults for heinous crimes?",
+    "back": "16 to 18 years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_15",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_children",
+    "front": "Who won the Nobel Peace Prize in 2014 for children's rights activism in India?",
+    "back": "Kailash Satyarthi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_16",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_youth_elderly",
+    "front": "Under the Maintenance of Parents Act, what happens if an heir refuses to care for a parent after receiving their property?",
+    "back": "The property transfer can be declared void by the tribunal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_17",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_youth_elderly",
+    "front": "At what age is a person considered a 'senior citizen' under the 2007 Maintenance Act?",
+    "back": "60 years or above.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_18",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "Does anticipatory bail apply to offenses under the SC/ST (PoA) Act?",
+    "back": "No (Strictly barred by Section 18).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_19",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "Which constitutional article established the National Commission for Scheduled Tribes?",
+    "back": "Article 338A.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_20",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "What does PESA stand for?",
+    "back": "Panchayats (Extension to the Scheduled Areas) Act, 1996.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_21",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "Under PESA, which body is empowered to safeguard traditional customs?",
+    "back": "The Gram Sabha.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_22",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "How many disabilities are recognized under the RPwD Act 2016?",
+    "back": "21.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_hr_23",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "What is the job reservation quota for persons with benchmark disabilities?",
+    "back": "4%.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_hr_24",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "What percentage constitutes a 'benchmark disability'?",
+    "back": "Not less than 40%.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_hr_25",
+    "subjectId": "sub_human_rights",
+    "topicId": "top_hr_marginalized",
+    "front": "When is the International Day of Persons with Disabilities observed?",
+    "back": "December 3.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_1",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "front": "When is National Space Day celebrated in India?",
+    "back": "August 23 (The day Chandrayaan-3 landed).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_2",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "front": "What is the name of the rover deployed by Chandrayaan-3?",
+    "back": "Pragyan.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_3",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "front": "Which union was added to the G20 during India's presidency?",
+    "back": "The African Union (AU).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_4",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "front": "Name the 4 countries that officially joined BRICS in January 2024.",
+    "back": "Egypt, Ethiopia, Iran, and the UAE.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_5",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_national_intl",
+    "front": "What is 'Vyommitra'?",
+    "back": "A humanoid robot developed by ISRO for the Gaganyaan mission.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_6",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "front": "What is the official name of the Mumbai Trans Harbour Link?",
+    "back": "Atal Bihari Vajpayee Sewri-Nhava Sheva Atal Setu.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_7",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "front": "The Samruddhi Mahamarg directly passes through how many districts?",
+    "back": "10 districts.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_8",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "front": "Which scheme in Maharashtra provides ₹6,000 annually to farmers?",
+    "back": "Namo Shetkari Mahasanman Nidhi Yojana.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_9",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "front": "What is the total length of the Atal Setu bridge?",
+    "back": "21.8 km.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_10",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_maharashtra",
+    "front": "Which two endpoints are connected by the Samruddhi Mahamarg?",
+    "back": "Mumbai (Thane) and Nagpur.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_11",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "front": "Who are the primary beneficiaries of the PM Vishwakarma Yojana?",
+    "back": "Traditional artisans and craftspeople.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_12",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "front": "How many units of free electricity are promised under PM Surya Ghar Yojana?",
+    "back": "Up to 300 units per month.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_13",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "front": "What is the health insurance cover under PM-JAY (Ayushman Bharat)?",
+    "back": "₹5 Lakhs per family per year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_14",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "front": "Which census database is used to identify Ayushman Bharat beneficiaries?",
+    "back": "SECC 2011 (Socio-Economic Caste Census).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_15",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_schemes",
+    "front": "What type of scheme is PM Vishwakarma (Central Sector or Centrally Sponsored)?",
+    "back": "Central Sector Scheme (100% funded by the Union Govt).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_16",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "front": "Who won the Nobel Peace Prize in 2023?",
+    "back": "Narges Mohammadi (Iran).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_17",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "front": "How many individuals were awarded the Bharat Ratna in 2024?",
+    "back": "Five (5).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_18",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "front": "Who is known as the 'Father of India's Green Revolution' and received a Bharat Ratna in 2024?",
+    "back": "Dr. M.S. Swaminathan.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_19",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "front": "Claudia Goldin won the 2023 Nobel Prize in which field?",
+    "back": "Economics.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_20",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_awards",
+    "front": "Who received the Maharashtra Bhushan award for the year 2023?",
+    "back": "Ashok Saraf (Actor).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_ca_21",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "front": "How many medals did India win at the 19th Asian Games?",
+    "back": "107.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_22",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "front": "What was India's final rank in the medal tally at the 19th Asian Games?",
+    "back": "4th.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_ca_23",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "front": "Which player won the 'Player of the Tournament' at the 2023 Men's Cricket World Cup?",
+    "back": "Virat Kohli.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_24",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "front": "Who won the 2024 T20 World Cup?",
+    "back": "India.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_ca_25",
+    "subjectId": "sub_current_affairs",
+    "topicId": "top_ca_sports",
+    "front": "Who took the most wickets in the 2023 Men's Cricket World Cup?",
+    "back": "Mohammed Shami (24 wickets).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_1",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "front": "When are Kharif crops sown and harvested?",
+    "back": "Sown in June-July (onset of monsoon), harvested in September-October.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_2",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "front": "Wheat, Gram, and Mustard belong to which cropping season?",
+    "back": "Rabi (Winter season).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_3",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "front": "What is the short cropping season between Rabi and Kharif called?",
+    "back": "Zaid season.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_4",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "front": "Maharashtra is the largest producer of which pulse crop?",
+    "back": "Tur (Arhar/Pigeon Pea).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_5",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_cropping",
+    "front": "Which region in Maharashtra is known as the 'Sugar Bowl'?",
+    "back": "Western Maharashtra (Kolhapur, Sangli, Satara, Pune).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_6",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "front": "What is another name for Black Cotton Soil?",
+    "back": "Regur Soil.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_7",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "front": "Which rock type decomposes to form the black soil of Maharashtra?",
+    "back": "Basaltic rock (from Deccan lava flows).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_8",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "front": "What characteristic gives black soil its 'self-ploughing' capacity?",
+    "back": "It develops deep, wide cracks during dry summers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_9",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "front": "In which region of Maharashtra is Laterite (Jambhi) soil predominantly found?",
+    "back": "South Konkan (Ratnagiri, Sindhudurg).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_10",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_soils",
+    "front": "Which soil is best suited for growing Cashewnut and Alphonso Mangoes?",
+    "back": "Laterite Soil.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_11",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "front": "What is the largest source of irrigation in India?",
+    "back": "Tubewells and Wells (Groundwater).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_12",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "front": "Tank irrigation is most common in which geographical region?",
+    "back": "Peninsular India (due to hard rock terrain).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_13",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "front": "What is 'Fertigation'?",
+    "back": "The application of fertilizers along with irrigation water (mostly via drip irrigation).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_14",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "front": "Which micro-irrigation method has the highest water use efficiency?",
+    "back": "Drip Irrigation (90-95%).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_15",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_irrigation",
+    "front": "What does a 'Watershed' refer to?",
+    "back": "A catchment area where all rainwater drains into a single common outlet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_16",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "front": "Which body recommends the Minimum Support Price (MSP)?",
+    "back": "CACP (Commission for Agricultural Costs and Prices).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_17",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "front": "What pricing mechanism is used for Sugarcane instead of MSP?",
+    "back": "FRP (Fair and Remunerative Price).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_18",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "front": "What does the 'A2+FL' formula include in MSP calculation?",
+    "back": "Actual paid-out costs (A2) + Imputed value of family labor (FL).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_19",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "front": "What does APMC stand for?",
+    "back": "Agricultural Produce Market Committee.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_20",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_economics",
+    "front": "What is e-NAM?",
+    "back": "National Agriculture Market (a pan-India electronic trading portal networking APMCs).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_21",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "front": "In which year was NABARD established?",
+    "back": "1982.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_agri_22",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "front": "NABARD was set up on the recommendation of which committee?",
+    "back": "B. Sivaraman Committee.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_23",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "front": "What is the full form of RIDF managed by NABARD?",
+    "back": "Rural Infrastructure Development Fund.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_agri_24",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "front": "Where was the first cooperative sugar factory in Asia established?",
+    "back": "Pravaranagar (Loni), Maharashtra (1950).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_agri_25",
+    "subjectId": "sub_agri_rural",
+    "topicId": "top_agri_rural_dev",
+    "front": "Who pioneered the cooperative sugar factory movement in Maharashtra?",
+    "back": "Dr. Vithalrao Vikhe Patil and Dhananjayrao Gadgil.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_1",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "front": "What does MLRC stand for?",
+    "back": "Maharashtra Land Revenue Code (1966).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_2",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "front": "Who is the principal revenue officer of a district?",
+    "back": "The Collector.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_3",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "front": "Which village-level official maintains the 7/12 extract?",
+    "back": "The Talathi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_4",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "front": "Who grants permission to convert agricultural land to N.A. (Non-Agricultural) use?",
+    "back": "The Collector (under Section 44).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_5",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_mlrc",
+    "front": "Who is the chief revenue officer of a Taluka?",
+    "back": "The Tahsildar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_6",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "front": "What is the normal time limit to reply to an RTI query?",
+    "back": "30 days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_7",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "front": "What is the time limit for an RTI query concerning life and liberty?",
+    "back": "48 hours.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_8",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "front": "Which section of the RTI Act mandates proactive disclosure of information?",
+    "back": "Section 4.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_9",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "front": "Which section lists the exemptions to disclosure under the RTI Act?",
+    "back": "Section 8.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_10",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rti",
+    "front": "What is the maximum penalty that can be imposed on a PIO for delaying information?",
+    "back": "₹25,000 (₹250 per day).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_11",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "front": "Are Members of Parliament (MPs) considered 'Public Servants' under the Prevention of Corruption Act?",
+    "back": "Yes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_12",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "front": "What major requirement did Section 17A (2018 amendment) introduce for investigations?",
+    "back": "Prior approval (sanction) is required to investigate a public servant's official decisions.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_13",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "front": "Is giving a bribe a criminal offense under the PCA?",
+    "back": "Yes (under Section 8, amended in 2018).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_14",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "front": "What is the grace period to report forced bribery without facing prosecution?",
+    "back": "7 days.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_15",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_pca",
+    "front": "Which state agency investigates corruption by Maharashtra government employees?",
+    "back": "The Anti-Corruption Bureau (ACB).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_16",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "front": "Who is the head of the police force for the entire state of Maharashtra?",
+    "back": "The Director General of Police (DGP).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_17",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "front": "In a rural district, the SP works under the general control of which officer?",
+    "back": "The District Magistrate (Collector).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_18",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "front": "Who holds executive magisterial powers in cities like Mumbai and Pune?",
+    "back": "The Commissioner of Police.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_19",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "front": "What does 'Tadipaar' refer to in the context of the Maharashtra Police Act?",
+    "back": "Externment (removing a criminal/gang from a specific jurisdiction).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_20",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_police",
+    "front": "Which department of the State Government holds the superintendence of the police force?",
+    "back": "The Home Department.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_21",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "front": "What is the primary portal for citizens to access services under the RTS Act in Maharashtra?",
+    "back": "Aaple Sarkar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fc_law_22",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "front": "Who is the officer assigned to provide a public service within a time limit?",
+    "back": "The Designated Officer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_23",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "front": "What is the time limit to file a first appeal if a service is denied under the RTS Act?",
+    "back": "30 days.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "fc_law_24",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "front": "What is the maximum penalty on a Designated Officer for unjustified delay?",
+    "back": "₹5,000.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "fc_law_25",
+    "subjectId": "sub_law_acts",
+    "topicId": "top_law_rts",
+    "front": "Who deducts the penalty amount from the defaulting officer?",
+    "back": "It is deducted directly from their salary.",
+    "difficulty": "easy"
+  }
+]

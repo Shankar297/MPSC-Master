@@ -1,0 +1,26 @@
+{
+  "lastUpdated": "2026-07-06T12:00:00Z",
+  "exams": [
+    {
+      "id": "exam_rajyaseva_prelims",
+      "name": "MPSC Rajyaseva (State Services)",
+      "date": "2026-05-31",
+      "type": "Prelims",
+      "url": "https://mpsc.gov.in/home"
+    },
+    {
+      "id": "exam_combine_prelims",
+      "name": "Combine Group B Services",
+      "date": "2026-06-14",
+      "type": "Prelims",
+      "url": "https://mpsc.gov.in/home"
+    },
+    {
+      "id": "exam_rajyaseva_mains",
+      "name": "MPSC Rajyaseva",
+      "date": "2026-10-03",
+      "type": "Mains",
+      "url": "https://mpsc.gov.in/home"
+    }
+  ]
+}
